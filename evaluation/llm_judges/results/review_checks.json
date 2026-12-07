@@ -1,0 +1,151 @@
+{
+ "route_S1": {
+  "n_pairs": 437,
+  "n_sentences": 150,
+  "gptoss": {
+   "gap": -0.34,
+   "cluster_ci": [
+    -0.489,
+    -0.195
+   ],
+   "sentence_level_p": 9.06426834477611e-05
+  },
+  "qwen": {
+   "gap": -0.383,
+   "cluster_ci": [
+    -0.494,
+    -0.272
+   ],
+   "sentence_level_p": 1.294473977896517e-09
+  },
+  "qwen_noref": {
+   "gap": -0.614,
+   "cluster_ci": [
+    -0.747,
+    -0.477
+   ],
+   "sentence_level_p": 3.239938558944334e-13
+  },
+  "llama": {
+   "gap": -0.296,
+   "cluster_ci": [
+    -0.415,
+    -0.177
+   ],
+   "sentence_level_p": 2.4222149056448378e-06
+  }
+ },
+ "route_S2": {
+  "n_pairs": 450,
+  "n_sentences": 150,
+  "gptoss": {
+   "gap": -0.608,
+   "cluster_ci": [
+    -0.759,
+    -0.457
+   ],
+   "sentence_level_p": 1.17663129543853e-12
+  },
+  "qwen": {
+   "gap": -0.586,
+   "cluster_ci": [
+    -0.728,
+    -0.444
+   ],
+   "sentence_level_p": 7.336915363339559e-13
+  },
+  "qwen_noref": {
+   "gap": -0.737,
+   "cluster_ci": [
+    -0.887,
+    -0.588
+   ],
+   "sentence_level_p": 1.987000533492418e-15
+  },
+  "llama": {
+   "gap": -0.463,
+   "cluster_ci": [
+    -0.589,
+    -0.343
+   ],
+   "sentence_level_p": 2.1482254499383503e-10
+  },
+  "comprehensibility_usr_minus_hindi": {
+   "groq_gpt-oss-120b": -0.033,
+   "mistral_ministral-14b": 0.02,
+   "ollama_gemma3-4b": -0.073
+  },
+  "fluency_usr_minus_hindi": {
+   "groq_gpt-oss-120b": -0.067,
+   "mistral_ministral-14b": -0.02,
+   "ollama_gemma3-4b": -0.06
+  }
+ },
+ "holm_max_adjusted_p": 5.29829481280754e-07,
+ "typ_cluster": {
+  "gptoss": {
+   "coef10": 0.047,
+   "ci": [
+    0.021,
+    0.072
+   ],
+   "p": 0.00034
+  },
+  "gptoss_ctrl_to_ref": {
+   "coef10": 0.05,
+   "ci": [
+    0.024,
+    0.076
+   ],
+   "p": 0.00019
+  },
+  "qwen": {
+   "coef10": 0.083,
+   "ci": [
+    0.06,
+    0.106
+   ],
+   "p": 5.6e-13
+  },
+  "qwen_ctrl_to_ref": {
+   "coef10": 0.061,
+   "ci": [
+    0.037,
+    0.084
+   ],
+   "p": 5.7e-07
+  },
+  "qwen_noref": {
+   "coef10": 0.085,
+   "ci": [
+    0.062,
+    0.108
+   ],
+   "p": 4.4e-13
+  },
+  "qwen_noref_ctrl_to_ref": {
+   "coef10": 0.082,
+   "ci": [
+    0.057,
+    0.107
+   ],
+   "p": 8.4e-11
+  },
+  "llama": {
+   "coef10": 0.105,
+   "ci": [
+    0.082,
+    0.129
+   ],
+   "p": 1.7e-18
+  },
+  "llama_ctrl_to_ref": {
+   "coef10": 0.05,
+   "ci": [
+    0.027,
+    0.074
+   ],
+   "p": 3.2e-05
+  }
+ }
+}

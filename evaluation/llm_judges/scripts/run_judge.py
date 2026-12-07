@@ -2,7 +2,7 @@
 """LLM-as-judge for the 2,384 rated outputs (Study 1 and Study 2). The judge sees what the annotators saw (Hindi source,
 English reference, output), uses the annotators' adequacy scale, and says whether information was added, omitted or
 changed. Resumable (appends to judge_<name>.jsonl); rotates over the API keys on rate limits.
-Usage (WSL):  python3 run_judge.py gptoss|qwen [n_items]"""
+Usage (WSL):  python3 run_judge.py gptoss|qwen|qwen_noref|qwen_names|gptoss_names|llama|qwen_norm|gptoss_norm [n_items]"""
 import json, os, re, sys, time, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 SEG = os.path.join(HERE, '..', 'lre_metrics', 'segments.json')
@@ -10,7 +10,14 @@ KEYS = json.load(open(os.path.join(HERE, '..', '..', 'experiments', 'exp1', 'key
 EXP = os.path.join(HERE, '..', '..', 'experiments')
 JUDGES = {'gptoss': ('https://api.groq.com/openai/v1/chat/completions', 'openai/gpt-oss-120b', 'groq'),
           'qwen': ('https://api.groq.com/openai/v1/chat/completions', 'qwen/qwen3.8-27b', 'groq'),
-          'qwen_noref': ('https://api.groq.com/openai/v1/chat/completions', 'qwen/qwen3.8-27b', 'groq')}
+          'qwen_noref': ('https://api.groq.com/openai/v1/chat/completions', 'qwen/qwen3.8-27b', 'groq'),
+          # names condition (26 Nov 2026): same prompt + an explicit note on name spellings; Study 2 outputs only
+          'qwen_names': ('https://api.groq.com/openai/v1/chat/completions', 'qwen/qwen3.8-27b', 'groq'),
+          'gptoss_names': ('https://api.groq.com/openai/v1/chat/completions', 'openai/gpt-oss-120b', 'groq'),
+          # ACL 2027 version: a third model family (all outputs), and the name-normalised condition (Study 2; names respelled as in the reference)
+          'llama': ('http://localhost:11434/v1/chat/completions', 'llama3.1:8b', 'groq'),   # 29 Nov 2026: llama-3.3-70b left Groq; local Llama 3.1 8B (Ollama, CPU); key header ignored
+          'qwen_norm': ('https://api.groq.com/openai/v1/chat/completions', 'qwen/qwen3.8-27b', 'groq'),
+          'gptoss_norm': ('https://api.groq.com/openai/v1/chat/completions', 'openai/gpt-oss-120b', 'groq')}
 NAME = sys.argv[1]
 NOREF = NAME.endswith('_noref')
 URL, MODEL, PROV = JUDGES[NAME]
@@ -48,13 +55,25 @@ if NOREF:   # same prompt without the reference translation
 
 ''', '')
     assert '{ref}' not in PROMPT
+NAMES = NAME.endswith('_names')
+NAMENOTE = ('Names: Indian names of places, persons, deities and works may be written as they are pronounced in Hindi, '
+            'so their spelling can differ from the reference (for example extra vowels, or a final -a). '
+            'A different spelling of the same name is not an error and must not lower the rating; '
+            'only a different name, place or person is an error.')
+if NAMES:
+    a = 'transliterated Indian names are not errors if the meaning is kept.'
+    assert a in PROMPT
+    PROMPT = PROMPT.replace(a, a + '\n' + NAMENOTE)
 
+NORM = NAME.endswith('_norm')             # same prompt as the base judge; the output has its names respelled as in the reference
+NORMOUT = json.load(open(os.path.join(HERE, 'names_normalized.json'), encoding='utf-8')) if NORM else {}
 seg = json.load(open(SEG, encoding='utf-8'))
 items, seen = [], set()
 for r in seg:
     k = '%s|%s|%s' % (r['sys'], r['dom'], r['sid'])
     if k in seen: continue
-    seen.add(k); items.append((k, SRC.get((r['dom'], r['sid'])), r['ref'], r['out']))
+    if (NAMES or NORM) and r['study'] != 'S2': continue
+    seen.add(k); items.append((k, SRC.get((r['dom'], r['sid'])), r['ref'], NORMOUT[k] if NORM else r['out']))
 done = set()
 if os.path.exists(OUT):
     for l in open(OUT, encoding='utf-8'):
@@ -79,7 +98,7 @@ def parse(text):
 def call(src, ref, out):
     global ki
     payload = {'model': MODEL, 'temperature': 0, 'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': (PROMPT.format(src=src, out=out) if NOREF else PROMPT.format(src=src, ref=ref, out=out))}]}
-    if NAME == 'gptoss': payload['reasoning_effort'] = 'low'
+    if NAME.startswith('gptoss'): payload['reasoning_effort'] = 'low'
     if NAME.startswith('qwen'): payload['reasoning_effort'] = 'none'
     body = json.dumps(payload).encode()
     last = None
@@ -87,7 +106,7 @@ def call(src, ref, out):
         key = KEYLIST[ki % len(KEYLIST)]
         try:
             req = urllib.request.Request(URL, data=body, headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'eval-script'})
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=(900 if 'localhost' in URL else 90)) as resp:
                 return parse(json.loads(resp.read())['choices'][0]['message']['content'])
         except urllib.error.HTTPError as e:
             last = 'HTTP %d %s' % (e.code, e.read()[:150])

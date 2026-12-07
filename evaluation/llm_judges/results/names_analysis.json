@@ -1,0 +1,172 @@
+{
+ "qwen_names": {
+  "n_outputs": 1200,
+  "missing": 0,
+  "tau_with_humans": {
+   "qwen": 0.527,
+   "qwen_names": 0.519
+  },
+  "n_pairs": 450,
+  "usr_minus_hindi": {
+   "gpt-oss-120b": {
+    "human": 0.18,
+    "qwen": -0.353,
+    "qwen_names": -0.287
+   },
+   "Gemma 3 4B": {
+    "human": 0.483,
+    "qwen": -0.267,
+    "qwen_names": -0.267
+   },
+   "Ministral 14B": {
+    "human": 0.473,
+    "qwen": 0,
+    "qwen_names": 0.02
+   }
+  },
+  "pairs_usr_better": {
+   "n": 206,
+   "qwen": 50.0,
+   "qwen_names": 50.5
+  },
+  "pairs_hindi_better": {
+   "n": 89,
+   "qwen": 80.9,
+   "qwen_names": 79.8
+  },
+  "gap": {
+   "qwen": [
+    -0.59,
+    -0.69,
+    -0.48
+   ],
+   "qwen_names": [
+    -0.56,
+    -0.66,
+    -0.45
+   ],
+   "gap_qwen_names_vs_zero_p": 1.8e-20,
+   "change_p": 0.1
+  },
+  "rated5": {
+   "Hindi|name_differs=False": {
+    "n": 316,
+    "qwen": 4.87,
+    "qwen_names": 4.86,
+    "qwen_le3": 1.3,
+    "qwen_names_le3": 1.3
+   },
+   "Hindi|name_differs=True": {
+    "n": 59,
+    "qwen": 4.75,
+    "qwen_names": 4.71,
+    "qwen_le3": 8.5,
+    "qwen_names_le3": 8.5
+   },
+   "USR|name_differs=False": {
+    "n": 175,
+    "qwen": 4.62,
+    "qwen_names": 4.65,
+    "qwen_le3": 8.0,
+    "qwen_names_le3": 6.3
+   },
+   "USR|name_differs=True": {
+    "n": 82,
+    "qwen": 4.21,
+    "qwen_names": 4.35,
+    "qwen_le3": 19.5,
+    "qwen_names_le3": 17.1
+   }
+  },
+  "inadequate_outputs": {
+   "n": 142,
+   "qwen_scored_4or5": 22.5,
+   "qwen_names_scored_4or5": 23.2
+  }
+ },
+ "gptoss_names": {
+  "n_outputs": 1200,
+  "missing": 0,
+  "tau_with_humans": {
+   "gptoss": 0.448,
+   "gptoss_names": 0.45
+  },
+  "n_pairs": 450,
+  "usr_minus_hindi": {
+   "gpt-oss-120b": {
+    "human": 0.18,
+    "gptoss": -0.353,
+    "gptoss_names": -0.273
+   },
+   "Gemma 3 4B": {
+    "human": 0.483,
+    "gptoss": -0.12,
+    "gptoss_names": -0.133
+   },
+   "Ministral 14B": {
+    "human": 0.473,
+    "gptoss": -0.213,
+    "gptoss_names": -0.127
+   }
+  },
+  "pairs_usr_better": {
+   "n": 206,
+   "gptoss": 37.9,
+   "gptoss_names": 38.8
+  },
+  "pairs_hindi_better": {
+   "n": 89,
+   "gptoss": 62.9,
+   "gptoss_names": 62.9
+  },
+  "gap": {
+   "gptoss": [
+    -0.61,
+    -0.73,
+    -0.49
+   ],
+   "gptoss_names": [
+    -0.56,
+    -0.68,
+    -0.44
+   ],
+   "gap_gptoss_names_vs_zero_p": 1e-16,
+   "change_p": 0.15
+  },
+  "rated5": {
+   "Hindi|name_differs=False": {
+    "n": 316,
+    "gptoss": 4.92,
+    "gptoss_names": 4.93,
+    "gptoss_le3": 0.9,
+    "gptoss_names_le3": 1.9
+   },
+   "Hindi|name_differs=True": {
+    "n": 59,
+    "gptoss": 4.86,
+    "gptoss_names": 4.95,
+    "gptoss_le3": 5.1,
+    "gptoss_names_le3": 1.7
+   },
+   "USR|name_differs=False": {
+    "n": 175,
+    "gptoss": 4.82,
+    "gptoss_names": 4.83,
+    "gptoss_le3": 2.9,
+    "gptoss_names_le3": 3.4
+   },
+   "USR|name_differs=True": {
+    "n": 82,
+    "gptoss": 4.39,
+    "gptoss_names": 4.46,
+    "gptoss_le3": 20.7,
+    "gptoss_names_le3": 15.9
+   }
+  },
+  "inadequate_outputs": {
+   "n": 142,
+   "gptoss_scored_4or5": 40.1,
+   "gptoss_names_scored_4or5": 38.0
+  }
+ }
+}

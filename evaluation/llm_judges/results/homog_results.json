@@ -1,0 +1,95 @@
+{
+ "similarity_S1": {
+  "Hindi_inter_llm": 58.82,
+  "Hindi_to_ref": 55.91,
+  "Hindi_distinct_types": 0.53,
+  "USR_inter_llm": 75.89,
+  "USR_to_ref": 57.59,
+  "USR_distinct_types": 0.45,
+  "n_sentences": 148
+ },
+ "similarity_S2": {
+  "Hindi_inter_llm": 54.54,
+  "Hindi_to_ref": 53.2,
+  "Hindi_distinct_types": 0.56,
+  "USR_inter_llm": 70.0,
+  "USR_to_ref": 57.6,
+  "USR_distinct_types": 0.47,
+  "n_sentences": 150
+ },
+ "typicality_by_route": "{('S1', 'Hindi'): 58.43, ('S1', 'USR'): 44.54, ('S2', 'Hindi'): 54.82, ('S2', 'USR'): 45.74}",
+ "regression": {
+  "gptoss": {
+   "coef_per_10_chrf": 0.047,
+   "ci": [
+    0.027,
+    0.067
+   ],
+   "p": 4.8e-06,
+   "n": 2376
+  },
+  "gptoss_ctrl_to_ref": {
+   "coef_per_10_chrf": 0.05,
+   "ci": [
+    0.029,
+    0.07
+   ],
+   "p": 1.7e-06,
+   "n": 2376
+  },
+  "qwen": {
+   "coef_per_10_chrf": 0.083,
+   "ci": [
+    0.066,
+    0.1
+   ],
+   "p": 4.4e-21,
+   "n": 2376
+  },
+  "qwen_ctrl_to_ref": {
+   "coef_per_10_chrf": 0.061,
+   "ci": [
+    0.042,
+    0.079
+   ],
+   "p": 1e-10,
+   "n": 2376
+  },
+  "qwen_noref": {
+   "coef_per_10_chrf": 0.085,
+   "ci": [
+    0.066,
+    0.104
+   ],
+   "p": 5.3e-19,
+   "n": 2376
+  },
+  "qwen_noref_ctrl_to_ref": {
+   "coef_per_10_chrf": 0.082,
+   "ci": [
+    0.063,
+    0.101
+   ],
+   "p": 9.2e-17,
+   "n": 2376
+  },
+  "llama": {
+   "coef_per_10_chrf": 0.105,
+   "ci": [
+    0.088,
+    0.123
+   ],
+   "p": 1.3e-32,
+   "n": 2376
+  },
+  "llama_ctrl_to_ref": {
+   "coef_per_10_chrf": 0.05,
+   "ci": [
+    0.032,
+    0.069
+   ],
+   "p": 4.4e-08,
+   "n": 2376
+  }
+ }
+}

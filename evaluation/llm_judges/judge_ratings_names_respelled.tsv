@@ -1,0 +1,1201 @@
+domain	id	system	input	output_names_respelled	gptoss120b_respelled_adequacy	gptoss120b_respelled_added	gptoss120b_respelled_omitted	gptoss120b_respelled_changed	qwen38_27b_respelled_adequacy	qwen38_27b_respelled_added	qwen38_27b_respelled_omitted	qwen38_27b_respelled_changed
+geography	G041	gemma3-4b	Hindi sentence	They are illuminated by the light of the stars.	5	no	no	no	5	no	no	no
+geography	G041	gemma3-4b	USR chunks	They lit with the light of stars.	2	no	yes	yes	3	no	no	yes
+geography	G041	google_translate	Hindi sentence	They are illuminated by starlight.	5	no	no	no	5	no	no	no
+geography	G041	gpt-oss-120b	Hindi sentence	They are illuminated by the light of the stars.	5	no	no	no	5	no	no	no
+geography	G041	gpt-oss-120b	USR chunks	They are lit with the light of stars.	5	no	no	no	5	no	no	no
+geography	G041	indictrans2	Hindi sentence	They are illuminated by the light of stars.	5	no	no	no	5	no	no	no
+geography	G041	ministral-14b	Hindi sentence	They are illuminated by the light of the stars.	5	no	no	no	5	no	no	no
+geography	G041	ministral-14b	USR chunks	They are lit with the light of the stars.	5	no	no	no	5	no	no	no
+geography	G052b	gemma3-4b	Hindi sentence	Whose leader is the sun.	5	no	no	no	5	no	no	no
+geography	G052b	gemma3-4b	USR chunks	The sun’s head is hot.	1	yes	yes	yes	1	yes	yes	yes
+geography	G052b	google_translate	Hindi sentence	Whose head is Surya.	5	no	no	no	5	no	no	no
+geography	G052b	gpt-oss-120b	Hindi sentence	Whose chief is the Sun.	5	no	no	no	5	no	no	no
+geography	G052b	gpt-oss-120b	USR chunks	Whose head is the sun	5	no	no	no	5	no	no	no
+geography	G052b	indictrans2	Hindi sentence	Its head is the Sun.	5	no	no	no	4	no	no	no
+geography	G052b	ministral-14b	Hindi sentence	The sun is its sovereign.	5	no	no	no	3	no	no	yes
+geography	G052b	ministral-14b	USR chunks	The sun is the head of this.	4	yes	no	no	3	no	no	yes
+geography	G060	gemma3-4b	Hindi sentence	According to their distance from the sun, they are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.	5	no	no	no	5	no	no	no
+geography	G060	gemma3-4b	USR chunks	They are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune according to distance from the sun.	5	no	no	no	5	no	no	no
+geography	G060	google_translate	Hindi sentence	In order of distance from the Sun, they are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.	5	no	no	no	5	no	no	no
+geography	G060	gpt-oss-120b	Hindi sentence	According to their distance from the Sun, they are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.	5	no	no	no	5	no	no	no
+geography	G060	gpt-oss-120b	USR chunks	They are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune according to distance from the sun.	5	no	no	no	5	no	no	no
+geography	G060	indictrans2	Hindi sentence	By distance from the Sun, they are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.	5	no	no	no	5	no	no	no
+geography	G060	ministral-14b	Hindi sentence	According to their distance from the Sun, they are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.	5	no	no	no	5	no	no	no
+geography	G060	ministral-14b	USR chunks	They are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune in order of their distance from the sun.	5	no	no	no	5	no	no	no
+geography	G070	gemma3-4b	Hindi sentence	In size, it is the fifth largest planet.	5	no	no	no	5	no	no	no
+geography	G070	gemma3-4b	USR chunks	This is the fifth biggest planet in size.	5	no	no	no	5	no	no	no
+geography	G070	google_translate	Hindi sentence	In size, it is the fifth largest planet.	5	no	no	no	5	no	no	no
+geography	G070	gpt-oss-120b	Hindi sentence	In size, it is the fifth largest planet.	5	no	no	no	5	no	no	no
+geography	G070	gpt-oss-120b	USR chunks	This is the fifth biggest planet in size.	5	no	no	no	5	no	no	no
+geography	G070	indictrans2	Hindi sentence	In size, it is the fifth-largest planet.	5	no	no	no	5	no	no	no
+geography	G070	ministral-14b	Hindi sentence	In terms of size, it is the fifth-largest planet in the solar system.	4	yes	no	no	4	yes	no	no
+geography	G070	ministral-14b	USR chunks	This is the fifth biggest planet in size.	5	no	no	no	5	no	no	no
+geography	G077	gemma3-4b	Hindi sentence	The air contains essential gases for life, such as oxygen.	5	no	no	no	5	no	no	no
+geography	G077	gemma3-4b	USR chunks	Gases necessary for life like oxygen are present in the air.	5	no	no	no	5	no	no	no
+geography	G077	google_translate	Hindi sentence	Air contains gases essential for life, such as oxygen.	5	no	no	no	5	no	no	no
+geography	G077	gpt-oss-120b	Hindi sentence	The air contains gases essential for life, such as oxygen.	5	no	no	no	5	no	no	no
+geography	G077	gpt-oss-120b	USR chunks	The gases necessary for life, such as oxygen, are present in the air.	5	no	no	no	5	no	no	no
+geography	G077	indictrans2	Hindi sentence	The air contains gases necessary for life, such as oxygen.	5	no	no	no	5	no	no	no
+geography	G077	ministral-14b	Hindi sentence	The air contains essential gases for life, such as oxygen.	5	no	no	no	5	no	no	no
+geography	G077	ministral-14b	USR chunks	Gases necessary for life, such as oxygen, are present in the air.	5	no	no	no	5	no	no	no
+geography	G081	gemma3-4b	Hindi sentence	Our Earth has only one moon.	5	no	no	no	3	no	yes	no
+geography	G081	gemma3-4b	USR chunks	Only one moon satellite is near our earth.	3	yes	no	no	3	no	no	yes
+geography	G081	google_translate	Hindi sentence	Our Earth has only one satellite, the Moon.	5	no	no	no	5	no	no	no
+geography	G081	gpt-oss-120b	Hindi sentence	We have only one satellite near Earth, the Moon.	5	no	no	no	5	no	no	no
+geography	G081	gpt-oss-120b	USR chunks	There is only one moon satellite near our Earth.	2	yes	no	yes	3	no	no	yes
+geography	G081	indictrans2	Hindi sentence	Our Earth has only one satellite, the Moon.	5	no	no	no	5	no	no	no
+geography	G081	ministral-14b	Hindi sentence	Earth has only one natural satellite, the Moon.	5	yes	no	no	4	yes	no	no
+geography	G081	ministral-14b	USR chunks	There is only one natural satellite near our Earth.	4	no	yes	no	3	yes	yes	no
+geography	G116	gemma3-4b	Hindi sentence	We can only ever see one side of the moon.	3	no	yes	no	3	no	yes	no
+geography	G116	gemma3-4b	USR chunks	Why can we always see the same part of the moon?	5	no	no	no	5	no	no	no
+geography	G116	google_translate	Hindi sentence	Why do we always see the same part of the Moon?	5	no	no	no	5	no	no	no
+geography	G116	gpt-oss-120b	Hindi sentence	Why do we always see only one side of the Moon?	5	no	no	no	5	no	no	no
+geography	G116	gpt-oss-120b	USR chunks	Why can we always see the same part of the moon?	5	no	no	no	5	no	no	no
+geography	G116	indictrans2	Hindi sentence	Why do we always see the same part of the moon?	5	no	no	no	5	no	no	no
+geography	G116	ministral-14b	Hindi sentence	We always see only one side of the Moon because it is **tidally locked** to Earth, meaning it rotates on its axis in the same amount of time it takes to orbit our planet—about 27.3 days. This synchronization keeps the same face permanently turned toward us.	3	yes	no	no	3	yes	no	no
+geography	G116	ministral-14b	USR chunks	Why can we always see the same part of the moon?	5	no	no	no	5	no	no	no
+geography	G134	gemma3-4b	Hindi sentence	The globe shows countries, continents, and oceans in their correct proportions.	5	no	no	no	5	no	no	no
+geography	G134	gemma3-4b	USR chunks	Countries, continents, and oceans are shown on the globe in their correct size.	5	no	no	no	5	no	no	no
+geography	G134	google_translate	Hindi sentence	Countries, continents and oceans are shown on the globe in their correct sizes.	5	no	no	no	5	no	no	no
+geography	G134	gpt-oss-120b	Hindi sentence	Countries, continents, and oceans are shown on the globe in their correct sizes.	5	no	no	no	5	no	no	no
+geography	G134	gpt-oss-120b	USR chunks	Countries, continents, and oceans are shown on the globe in their correct size.	5	no	no	no	5	no	no	no
+geography	G134	indictrans2	Hindi sentence	Countries, continents, and oceans are shown in their exact shapes on the globe.	3	no	no	yes	3	no	no	yes
+geography	G134	ministral-14b	Hindi sentence	The globe accurately depicts countries, continents, and oceans in their true shapes and proportions.	4	no	no	no	4	yes	no	no
+geography	G134	ministral-14b	USR chunks	A globe shows countries, continents, and oceans in their correct size.	5	no	no	no	5	no	no	no
+geography	G139	gemma3-4b	Hindi sentence	The two points on the globe through which the needle passes are the North and South Poles.	5	no	no	no	5	no	no	no
+geography	G139	gemma3-4b	USR chunks	Those two points on the globe, the north and south poles, are where the needle passes.	5	no	no	no	5	no	no	no
+geography	G139	google_translate	Hindi sentence	The two points on the globe through which the needle passes are the North and South Pole.	5	no	no	no	5	no	no	no
+geography	G139	gpt-oss-120b	Hindi sentence	The two points on the globe through which the needle passes are the North and South Poles.	5	no	no	no	5	no	no	no
+geography	G139	gpt-oss-120b	USR chunks	Those two points on the globe, the north and south poles, are the points through which the needle passes.	5	no	no	no	5	no	no	no
+geography	G139	indictrans2	Hindi sentence	The two points on the globe through which the needle passes are the North and South Poles.	5	no	no	no	5	no	no	no
+geography	G139	ministral-14b	Hindi sentence	The two points on the globe through which the needle passes are the North and South Poles.	5	no	no	no	5	no	no	no
+geography	G139	ministral-14b	USR chunks	The north and south poles are the two points on the globe through which a compass needle passes.	5	no	no	no	5	no	no	no
+geography	G158b	gemma3-4b	Hindi sentence	And Belo Horizonte is located 20 degrees south of the Equator.	5	no	no	no	5	no	no	no
+geography	G158b	gemma3-4b	USR chunks	Belo Horizonte is situated in 20 degrees south of the equator.	5	no	no	no	4	no	yes	no
+geography	G158b	google_translate	Hindi sentence	And Belo Horizonte is located 20 degrees south of the equator.	5	no	no	no	5	no	no	no
+geography	G158b	gpt-oss-120b	Hindi sentence	And Belo Horizonte is located 20 degrees south of the equatorial circle.	5	no	no	no	5	no	no	no
+geography	G158b	gpt-oss-120b	USR chunks	And Belo Horizonte is situated 20 degrees south of the equator.	5	no	no	no	5	no	no	no
+geography	G158b	indictrans2	Hindi sentence	And Belo Horizonte is located 20 degrees south of the equator.	5	no	no	no	5	no	no	no
+geography	G158b	ministral-14b	Hindi sentence	And thus, the **Horizonte Belo** lies **20 degrees south** of the **Equator**.	4	no	no	yes	3	yes	no	yes
+geography	G158b	ministral-14b	USR chunks	Belo Horizonte is situated 20 degrees south of the equator.	5	no	no	no	4	no	yes	no
+geography	G211	gemma3-4b	Hindi sentence	It would be difficult to create schedules for trains that pass through many time zones.	4	no	yes	no	5	no	no	no
+geography	G211	gemma3-4b	USR chunks	Preparing a timetable for trains passing through many longitudes will be difficult.	4	no	yes	no	4	no	yes	no
+geography	G211	google_translate	Hindi sentence	For example, it would be difficult to prepare timetables for trains passing through many longitudes.	5	no	no	no	5	no	no	no
+geography	G211	gpt-oss-120b	Hindi sentence	Creating a timetable would be difficult for trains that pass through many different regions.	4	no	no	yes	3	no	yes	yes
+geography	G211	gpt-oss-120b	USR chunks	For example, preparing a timetable for trains passing through many longitudes will be difficult.	5	no	no	no	5	no	no	no
+geography	G211	indictrans2	Hindi sentence	For example, it will be difficult to schedule trains passing through many long distances.	3	no	no	yes	3	no	no	yes
+geography	G211	ministral-14b	Hindi sentence	For example, scheduling trains that traverse multiple time zones would be a complex task.	5	no	no	no	4	no	no	no
+geography	G211	ministral-14b	USR chunks	Preparing timetables for trains crossing multiple time zones, such as those passing through many longitudes, will be difficult.	5	no	no	no	4	yes	no	no
+geography	G215	gemma3-4b	Hindi sentence	It is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	gemma3-4b	USR chunks	This is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	google_translate	Hindi sentence	This is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	gpt-oss-120b	Hindi sentence	It is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	gpt-oss-120b	USR chunks	This is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	indictrans2	Hindi sentence	It is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G215	ministral-14b	Hindi sentence	This is known as **Indian Standard Time (IST)**.	5	yes	no	no	4	yes	no	no
+geography	G215	ministral-14b	USR chunks	This is known as Indian Standard Time.	5	no	no	no	5	no	no	no
+geography	G226	gemma3-4b	Hindi sentence	Each time zone encompasses an area up to 15° of longitude.	5	no	no	no	5	no	no	no
+geography	G226	gemma3-4b	USR chunks	Every zone in this way surrounds the area till 15 degrees longitude.	4	no	no	no	3	no	yes	yes
+geography	G226	google_translate	Hindi sentence	Thus each time zone covers an area up to 15° longitude.	5	no	no	no	5	no	no	no
+geography	G226	gpt-oss-120b	Hindi sentence	Thus, each time zone encompasses an area up to 15° of longitude.	5	no	no	no	5	no	no	no
+geography	G226	gpt-oss-120b	USR chunks	Every zone, in this way, surrounds the area up to 15 degrees longitude.	5	no	no	no	4	no	no	no
+geography	G226	indictrans2	Hindi sentence	Each time zone thus encompasses an area up to 15 ° longitude.	5	no	no	no	5	no	no	no
+geography	G226	ministral-14b	Hindi sentence	Each time zone thus encompasses an area spanning up to 15 degrees of longitude.	5	no	no	no	5	no	no	no
+geography	G226	ministral-14b	USR chunks	Every zone in this way surrounds an area extending up to 15 degrees longitude.	5	no	no	no	4	no	no	no
+geography	G235	gemma3-4b	Hindi sentence	The Earth's rotation on its axis is called rotation.	5	no	no	no	5	no	no	no
+geography	G235	gemma3-4b	USR chunks	The rotation of the earth on its axis is called spinning.	4	no	no	yes	3	no	no	yes
+geography	G235	google_translate	Hindi sentence	The rotation of the Earth on its axis is called rotation.	5	no	no	no	4	no	no	no
+geography	G235	gpt-oss-120b	Hindi sentence	The Earth's rotation on its axis is called spinning.	5	no	no	no	3	no	no	yes
+geography	G235	gpt-oss-120b	USR chunks	The Earth's spinning on its own axis is called rotation.	5	no	no	no	5	no	no	no
+geography	G235	indictrans2	Hindi sentence	The rotation of the Earth on its axis is called rotation.	5	no	no	no	4	no	no	no
+geography	G235	ministral-14b	Hindi sentence	The rotation of the Earth on its axis is called **rotation** (or **spin**).	5	yes	no	no	4	yes	no	no
+geography	G235	ministral-14b	USR chunks	The spinning of Earth on its own axis is called rotation.	5	no	no	no	5	no	no	no
+geography	G237	gemma3-4b	Hindi sentence	The Earth’s axis is an imaginary line.	5	no	no	no	5	no	no	no
+geography	G237	gemma3-4b	USR chunks	The axis of the earth is one imaginary line.	5	no	no	no	4	yes	no	no
+geography	G237	google_translate	Hindi sentence	The Earth's axis is an imaginary line,	5	no	no	no	5	no	no	no
+geography	G237	gpt-oss-120b	Hindi sentence	The Earth's axis is an imaginary line.	5	no	no	no	5	no	no	no
+geography	G237	gpt-oss-120b	USR chunks	The axis of the Earth is one imaginary line.	5	no	no	no	3	yes	no	yes
+geography	G237	indictrans2	Hindi sentence	The Earth's axis is an imaginary line,	5	no	no	no	5	no	no	no
+geography	G237	ministral-14b	Hindi sentence	The Earth's axis is an imaginary line.	5	no	no	no	5	no	no	no
+geography	G237	ministral-14b	USR chunks	The axis of the Earth is an imaginary line.	5	no	no	no	5	no	no	no
+geography	G255	gemma3-4b	Hindi sentence	This extra day has been added to the month of February.	4	no	no	no	5	no	no	no
+geography	G255	gemma3-4b	USR chunks	This extra day is added in February.	4	no	no	no	4	no	yes	no
+geography	G255	google_translate	Hindi sentence	This extra day is added to the month of February.	5	no	no	no	5	no	no	no
+geography	G255	gpt-oss-120b	Hindi sentence	This extra day is added to the month of February.	5	no	no	no	5	no	no	no
+geography	G255	gpt-oss-120b	USR chunks	This extra day is added in February.	4	no	no	no	4	no	yes	no
+geography	G255	indictrans2	Hindi sentence	This extra day is added to the month of February.	5	no	no	no	5	no	no	no
+geography	G255	ministral-14b	Hindi sentence	In February, an extra day is added to this month. *(or more naturally: "February is the month where an extra day is added.")*	5	no	no	no	5	no	no	no
+geography	G255	ministral-14b	USR chunks	An extra day is added to the month of February.	5	no	no	no	5	no	no	no
+geography	G260b	gemma3-4b	Hindi sentence	The Earth is tilted in one direction throughout its orbit.	5	no	no	no	5	no	no	no
+geography	G260b	gemma3-4b	USR chunks	The Earth is inclined in its whole orbit in the same direction.	5	no	no	no	5	no	no	no
+geography	G260b	google_translate	Hindi sentence	That the Earth is tilted in the same direction throughout its orbit.	5	no	no	no	5	no	no	no
+geography	G260b	gpt-oss-120b	Hindi sentence	That the Earth is tilted in the same direction throughout its orbit.	5	no	no	no	5	no	no	no
+geography	G260b	gpt-oss-120b	USR chunks	The Earth is inclined in the same direction throughout its whole orbit.	5	no	no	no	5	no	no	no
+geography	G260b	indictrans2	Hindi sentence	that the Earth is tilted in the same direction throughout the orbit.	5	no	no	no	5	no	no	no
+geography	G260b	ministral-14b	Hindi sentence	The Earth remains tilted in the same direction throughout its entire orbit.	5	no	no	no	5	no	no	no
+geography	G260b	ministral-14b	USR chunks	The Earth is inclined in the same direction throughout its entire orbit.	5	no	no	no	5	no	no	no
+geography	G264	gemma3-4b	Hindi sentence	The sun's rays strike directly on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	gemma3-4b	USR chunks	Rays of sun fall straight on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	google_translate	Hindi sentence	The sun's rays fall directly on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	gpt-oss-120b	Hindi sentence	Sunlight falls directly on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	gpt-oss-120b	USR chunks	The sun’s rays fall straight on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	indictrans2	Hindi sentence	The sun's rays fall directly on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	ministral-14b	Hindi sentence	The sun’s rays fall directly on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G264	ministral-14b	USR chunks	The sun’s rays fall straight on the Tropic of Cancer.	5	no	no	no	5	no	no	no
+geography	G277	gemma3-4b	Hindi sentence	On March 21st and September 23rd, the sun's rays strike the equator directly.	5	no	no	no	5	no	no	no
+geography	G277	gemma3-4b	USR chunks	Rays of sun fall straight on 21 March and 23 September on the equator.	5	no	no	no	5	no	no	no
+geography	G277	google_translate	Hindi sentence	On March 21 and September 23, the sun's rays fall directly on the equator.	5	no	no	no	5	no	no	no
+geography	G277	gpt-oss-120b	Hindi sentence	On March 21 and September 23, the sun’s rays fall directly on the equator.	5	no	no	no	5	no	no	no
+geography	G277	gpt-oss-120b	USR chunks	Sun rays fall straight on the equator on March 21 and September 23.	5	no	no	no	5	no	no	no
+geography	G277	indictrans2	Hindi sentence	On 21 March and 23 September, the sun's rays fall directly on the equator.	5	no	no	no	5	no	no	no
+geography	G277	ministral-14b	Hindi sentence	On **March 21st (Vernal Equinox)** and **September 23rd (Autumnal Equinox)**, the Sun’s rays strike the **equator directly**.	5	yes	no	no	4	yes	no	no
+geography	G277	ministral-14b	USR chunks	On 21 March and 23 September, the sun’s rays fall straight on the equator.	5	no	no	no	5	no	no	no
+geography	G281b	gemma3-4b	Hindi sentence	When spring arrives in the Northern Hemisphere and autumn arrives in the Southern Hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	gemma3-4b	USR chunks	When the spring season occurs in the northern hemisphere and the autumn season occurs in the southern hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	google_translate	Hindi sentence	When it is spring in the Northern Hemisphere and autumn in the Southern Hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	gpt-oss-120b	Hindi sentence	When it is spring in the Northern Hemisphere and autumn in the Southern Hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	gpt-oss-120b	USR chunks	When spring occurs in the northern hemisphere and autumn occurs in the southern hemisphere	5	no	no	no	5	no	no	no
+geography	G281b	indictrans2	Hindi sentence	When there is spring in the northern hemisphere and autumn in the southern hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	ministral-14b	Hindi sentence	When it is spring in the Northern Hemisphere, it is autumn in the Southern Hemisphere.	5	no	no	no	5	no	no	no
+geography	G281b	ministral-14b	USR chunks	When the spring season occurs in the northern hemisphere and the autumn season occurs in the southern hemisphere	5	no	no	no	5	no	no	no
+geography	G296	gemma3-4b	Hindi sentence	Maps come in various types.	5	no	no	no	5	no	no	no
+geography	G296	gemma3-4b	USR chunks	Maps of different types are available.	4	yes	no	no	4	yes	no	no
+geography	G296	google_translate	Hindi sentence	There are different types of maps.	5	no	no	no	5	no	no	no
+geography	G296	gpt-oss-120b	Hindi sentence	Maps come in various types.	5	no	no	no	5	no	no	no
+geography	G296	gpt-oss-120b	USR chunks	There are maps of different types.	5	no	no	no	5	no	no	no
+geography	G296	indictrans2	Hindi sentence	Maps are of different types.	5	no	no	no	5	no	no	no
+geography	G296	ministral-14b	Hindi sentence	Maps come in various types.	5	no	no	no	5	no	no	no
+geography	G296	ministral-14b	USR chunks	There are maps of different types.	5	no	no	no	5	no	no	no
+geography	G336	gemma3-4b	Hindi sentence	The needle of this compass always points towards the north-south direction.	5	no	no	no	4	yes	no	no
+geography	G336	gemma3-4b	USR chunks	The direction of its magnetic needle is always in the north-south direction.	5	no	no	no	5	no	no	no
+geography	G336	google_translate	Hindi sentence	The direction of its magnetic needle is always in the north-south direction.	5	no	no	no	5	no	no	no
+geography	G336	gpt-oss-120b	Hindi sentence	Its magnetic needle always points in the north-south direction.	5	no	no	no	5	no	no	no
+geography	G336	gpt-oss-120b	USR chunks	The direction of its magnetic needle is always in a north‑south direction.	5	no	no	no	5	no	no	no
+geography	G336	indictrans2	Hindi sentence	Its magnetic needle direction is always north-south.	5	no	no	no	5	no	no	no
+geography	G336	ministral-14b	Hindi sentence	The magnetic needle of a compass always points in the north-south direction.	5	no	no	no	4	yes	no	no
+geography	G336	ministral-14b	USR chunks	The direction of its magnetic needle is always north-south.	5	no	no	no	5	no	no	no
+geography	G339	gemma3-4b	Hindi sentence	Therefore, they are represented using definite letters, shadows, colors, pictures, and lines.	5	no	no	no	5	no	no	no
+geography	G339	gemma3-4b	USR chunks	They are shown by using certain letters, shades, colours, pictures and lines.	4	no	yes	no	4	no	yes	no
+geography	G339	google_translate	Hindi sentence	Therefore, they are represented using certain letters, shadows, colors, pictures and lines.	5	no	no	no	5	no	no	no
+geography	G339	gpt-oss-120b	Hindi sentence	Therefore, they are represented using specific letters, shades, colors, pictures, and lines.	5	no	no	no	5	no	no	no
+geography	G339	gpt-oss-120b	USR chunks	Therefore they are shown by using certain letters, shades, colours, pictures and lines.	5	no	no	no	5	no	no	no
+geography	G339	indictrans2	Hindi sentence	Therefore, they are represented using fixed letters, shades, colours, drawings, and lines.	5	no	no	no	5	no	no	no
+geography	G339	ministral-14b	Hindi sentence	Therefore, they are depicted using fixed letters, shadows, colors, images, and lines.	5	no	no	no	4	no	no	no
+geography	G339	ministral-14b	USR chunks	Therefore, they are shown by using certain letters, shades, colours, pictures, and lines.	5	no	no	no	5	no	no	no
+geography	G345	gemma3-4b	Hindi sentence	These are considered clichés.	2	no	no	yes	2	no	yes	yes
+geography	G345	gemma3-4b	USR chunks	These are called conventional symbols.	5	no	no	no	5	no	no	no
+geography	G345	google_translate	Hindi sentence	These are called archetypes.	3	no	no	yes	2	no	no	yes
+geography	G345	gpt-oss-120b	Hindi sentence	These are called conventional symbols.	5	no	no	no	5	no	no	no
+geography	G345	gpt-oss-120b	USR chunks	These are called conventional symbols.	5	no	no	no	5	no	no	no
+geography	G345	indictrans2	Hindi sentence	These are called customary symbols.	5	no	no	no	5	no	no	no
+geography	G345	ministral-14b	Hindi sentence	These are called conventional symbols.	5	no	no	no	5	no	no	no
+geography	G345	ministral-14b	USR chunks	These are called conventional symbols.	5	no	no	no	5	no	no	no
+geography	G348b	gemma3-4b	Hindi sentence	To represent brown as mountains, yellow as plateaus, and green as plains.	5	no	no	no	4	no	no	no
+geography	G348b	gemma3-4b	USR chunks	And brown, yellow, and green colours are used for showing mountains, plateaus, and plains.	5	no	no	no	5	no	no	no
+geography	G348b	google_translate	Hindi sentence	Brown color to represent mountains, yellow color to represent plateaus and green color to represent plains.	5	no	no	no	5	no	no	no
+geography	G348b	gpt-oss-120b	Hindi sentence	Brown represents the mountains, yellow the plateaus, and green the plains.	5	no	no	no	5	no	no	no
+geography	G348b	gpt-oss-120b	USR chunks	And brown colour, yellow colour and green colour are used for showing mountains, plateaus and plains.	5	no	no	no	5	no	no	no
+geography	G348b	indictrans2	Hindi sentence	Brown to denote mountains, yellow to indicate plateaus, and green to denote plains.	5	no	no	no	5	no	no	no
+geography	G348b	ministral-14b	Hindi sentence	The earthy browns of the mountains, the golden hues of the plateaus, and the verdant greens of the plains.	5	no	no	no	3	yes	yes	no
+geography	G348b	ministral-14b	USR chunks	Brown, yellow, and green are used to show mountains, plateaus, and plains.	5	no	no	no	5	no	no	no
+geography	G368	gemma3-4b	Hindi sentence	What do you understand by the scale of a map?	5	no	no	no	5	no	no	no
+geography	G368	gemma3-4b	USR chunks	What do you understand about the map scale?	5	no	no	no	5	no	no	no
+geography	G368	google_translate	Hindi sentence	What do you understand by scale of map?	5	no	no	no	5	no	no	no
+geography	G368	gpt-oss-120b	Hindi sentence	What do you understand by the scale of a map?	5	no	no	no	5	no	no	no
+geography	G368	gpt-oss-120b	USR chunks	What do you understand by the scale of the map?	5	no	no	no	5	no	no	no
+geography	G368	indictrans2	Hindi sentence	What do you understand by the scale of the map?	5	no	no	no	5	no	no	no
+geography	G368	ministral-14b	Hindi sentence	What do you understand by the **scale of a map**?	5	no	no	no	5	no	no	no
+geography	G368	ministral-14b	USR chunks	What do you understand by the scale of the map?	5	no	no	no	5	no	no	no
+geography	G379b	gemma3-4b	Hindi sentence	And indicate the following.	5	no	no	no	5	no	no	no
+geography	G379b	gemma3-4b	USR chunks	and show following	4	no	no	no	4	no	no	no
+geography	G379b	google_translate	Hindi sentence	And show the following.	5	no	no	no	5	no	no	no
+geography	G379b	gpt-oss-120b	Hindi sentence	And display the following.	5	no	no	no	5	no	no	no
+geography	G379b	gpt-oss-120b	USR chunks	And show the following.	5	no	no	no	5	no	no	no
+geography	G379b	indictrans2	Hindi sentence	and indicate the following.	5	no	no	no	5	no	no	no
+geography	G379b	ministral-14b	Hindi sentence	Here’s the fluent English translation:	1	yes	yes	yes	1	yes	yes	no
+geography	G379b	ministral-14b	USR chunks	and show the following	5	no	no	no	5	no	no	no
+health	H014	gemma3-4b	Hindi sentence	Saliva destroys bacteria that cause bad breath.	5	no	no	no	5	no	no	no
+health	H014	gemma3-4b	USR chunks	Those bacteria destroy saliva created by bacteria in breath.	1	yes	yes	yes	1	yes	yes	yes
+health	H014	google_translate	Hindi sentence	Saliva destroys the bacteria that cause bad breath.	5	no	no	no	5	no	no	no
+health	H014	gpt-oss-120b	Hindi sentence	Saliva destroys the bacteria that cause bad breath.	5	no	no	no	5	no	no	no
+health	H014	gpt-oss-120b	USR chunks	Those bacteria that create a stinky breath destroy saliva.	1	no	no	yes	2	no	no	yes
+health	H014	indictrans2	Hindi sentence	Saliva destroys the bacteria that cause bad breath.	5	no	no	no	5	no	no	no
+health	H014	ministral-14b	Hindi sentence	Saliva helps eliminate the bacteria responsible for causing bad breath.	5	no	no	no	5	no	no	no
+health	H014	ministral-14b	USR chunks	Which bacteria in the breath that create a stink destroy the saliva.	1	no	no	yes	2	no	no	yes
+health	H018	gemma3-4b	Hindi sentence	Sugar-rich syrups are not considered healthy.	2	no	yes	yes	2	no	yes	yes
+health	H018	gemma3-4b	USR chunks	Gum with sugar is not considered good for health.	5	no	no	no	5	no	no	no
+health	H018	google_translate	Hindi sentence	Gum containing sugar is not considered good for health.	5	no	no	no	5	no	no	no
+health	H018	gpt-oss-120b	Hindi sentence	Chewing gum that contains sugar is not considered good for health.	5	no	no	no	5	no	no	no
+health	H018	gpt-oss-120b	USR chunks	Sugared‑containing gum is not considered good for health.	5	no	no	no	5	no	no	no
+health	H018	indictrans2	Hindi sentence	Sugar-containing gum is not considered good for health.	5	no	no	no	5	no	no	no
+health	H018	ministral-14b	Hindi sentence	Sugared gum is generally considered unhealthy.	5	no	no	no	5	no	no	no
+health	H018	ministral-14b	USR chunks	Sugar-free gum is not considered good for health.	1	no	no	yes	2	no	no	yes
+health	H027	gemma3-4b	Hindi sentence	Take a teaspoon and add three to four drops of lemon juice to it, along with salt.	4	yes	no	no	3	no	no	yes
+health	H027	gemma3-4b	USR chunks	By taking salt in one spoon, there should be three to four drops of lemon poured.	5	no	no	no	3	no	no	yes
+health	H027	google_translate	Hindi sentence	Take salt in a spoon and add three to four drops of lemon in it.	5	no	no	no	5	no	no	no
+health	H027	gpt-oss-120b	Hindi sentence	Take a spoonful of salt and add three to four drops of lemon to it.	5	no	no	no	5	no	no	no
+health	H027	gpt-oss-120b	USR chunks	Pour three to four drops of lemon there by taking one spoon of salt.	5	no	no	no	5	no	no	no
+health	H027	indictrans2	Hindi sentence	Take a teaspoon of salt and add three to four drops of lemon to it.	5	no	no	no	4	no	no	no
+health	H027	ministral-14b	Hindi sentence	Take a pinch of salt in a teaspoon and add three to four drops of lemon juice to it.	4	no	no	yes	4	yes	no	no
+health	H027	ministral-14b	USR chunks	Pour three to four drops of lemon into a spoonful of salt.	5	no	no	no	5	no	no	no
+health	H062	gemma3-4b	Hindi sentence	Drink plenty of water.	5	no	no	no	5	no	no	no
+health	H062	gemma3-4b	USR chunks	Take more water.	5	no	no	no	4	no	no	no
+health	H062	google_translate	Hindi sentence	drink more water	5	no	no	no	4	no	no	no
+health	H062	gpt-oss-120b	Hindi sentence	Take more water.	5	no	no	no	4	no	no	no
+health	H062	gpt-oss-120b	USR chunks	Take more water.	5	no	no	no	4	no	no	no
+health	H062	indictrans2	Hindi sentence	Drink more water	5	no	no	no	4	no	no	no
+health	H062	ministral-14b	Hindi sentence	Drink plenty of water.	5	no	no	no	5	no	no	no
+health	H062	ministral-14b	USR chunks	Take more water.	5	no	no	no	4	no	no	no
+health	H077c	gemma3-4b	Hindi sentence	If pain accompanies bone deformation, it is a symptom of bone tuberculosis.	5	no	no	no	5	no	no	no
+health	H077c	gemma3-4b	USR chunks	If deformation along with pain in bones may come, then this is a symptom of bone tuberculosis.	5	no	no	no	5	no	no	no
+health	H077c	google_translate	Hindi sentence	If there is deformity in the bones along with pain, then it is a symptom of bone TB.	5	no	no	no	5	no	no	no
+health	H077c	gpt-oss-120b	Hindi sentence	If, along with pain, there is also deformation of the bones, it is a symptom of bone TB.	5	no	no	no	5	no	no	no
+health	H077c	gpt-oss-120b	USR chunks	If bone deformation accompanied by pain may occur, then this is a symptom of bone tuberculosis.	5	no	no	no	4	no	no	no
+health	H077c	indictrans2	Hindi sentence	If the pain is accompanied by bone deformity, it is a symptom of bone TB.	5	no	no	no	5	no	no	no
+health	H077c	ministral-14b	Hindi sentence	When bone pain is accompanied by deformities or irregularities in the bones, it could be a sign of **bone tuberculosis (TB)**.	4	no	no	no	4	yes	no	no
+health	H077c	ministral-14b	USR chunks	If deformation along with pain in the bones may occur, then this is a symptom of bone tuberculosis.	5	no	no	no	4	no	no	no
+health	H078	gemma3-4b	Hindi sentence	This weakens the bones.	5	no	no	no	5	no	no	no
+health	H078	gemma3-4b	USR chunks	These bones become weak with this.	4	yes	no	no	4	yes	no	no
+health	H078	google_translate	Hindi sentence	This makes the bones weak	5	no	no	no	5	no	no	no
+health	H078	gpt-oss-120b	Hindi sentence	It weakens the bones.	5	no	no	no	4	no	no	no
+health	H078	gpt-oss-120b	USR chunks	Bones become weak with this.	5	no	no	no	5	no	no	no
+health	H078	indictrans2	Hindi sentence	This weakens the bones.	5	no	no	no	5	no	no	no
+health	H078	ministral-14b	Hindi sentence	This can weaken your bones.	4	yes	no	no	4	yes	no	no
+health	H078	ministral-14b	USR chunks	Bones become weak with this.	5	no	no	no	5	no	no	no
+health	H117	gemma3-4b	Hindi sentence	Another study has shown.	3	yes	no	yes	5	no	no	no
+health	H117	gemma3-4b	USR chunks	In one other study, it has been stated.	5	no	no	no	5	no	no	no
+health	H117	google_translate	Hindi sentence	Another study reported	4	no	no	no	5	no	no	no
+health	H117	gpt-oss-120b	Hindi sentence	Another study has reported.	5	no	no	no	4	no	no	no
+health	H117	gpt-oss-120b	USR chunks	In one other study, it has been stated.	5	no	no	no	5	no	no	no
+health	H117	indictrans2	Hindi sentence	Another study found that	4	no	no	no	5	no	no	no
+health	H117	ministral-14b	Hindi sentence	A separate study has also indicated this.	4	no	no	no	4	yes	no	no
+health	H117	ministral-14b	USR chunks	It was stated in another study.	4	no	no	no	5	no	no	no
+health	H121	gemma3-4b	Hindi sentence	Start adding nuts to your sweet or breakfast/mealtime treats.	4	no	yes	no	2	no	yes	yes
+health	H121	gemma3-4b	USR chunks	Daily, at breakfast or meal, one should start eating by sprinkling pieces of dry fruit in sweet.	5	no	no	no	4	no	no	no
+health	H121	google_translate	Hindi sentence	Start eating chopped dry fruits mixed with sweets every day during breakfast or lunch.	4	no	no	no	3	no	yes	yes
+health	H121	gpt-oss-120b	Hindi sentence	Start having a sweet mix of nuts and dried fruits every day at breakfast or meal times.	4	no	yes	yes	3	no	yes	yes
+health	H121	gpt-oss-120b	USR chunks	Start daily eating by sprinkling pieces of dry fruit in sweet at breakfast or a meal.	4	no	no	no	3	no	yes	no
+health	H121	indictrans2	Hindi sentence	At breakfast or lunchtime every day, start eating sliced nuts in a sweet burqa.	2	yes	yes	yes	2	no	yes	yes
+health	H121	ministral-14b	Hindi sentence	Start incorporating a sprinkle of chopped nuts into your sweets during breakfast or meals every day.	5	no	no	no	4	no	no	no
+health	H121	ministral-14b	USR chunks	Start sprinkling pieces of dry fruit into your sweet dishes every day at breakfast or mealtime.	4	no	yes	no	5	no	no	no
+health	H122b	gemma3-4b	Hindi sentence	It is advised to eat fresh fruits in every case.	5	no	no	no	4	no	yes	no
+health	H122b	gemma3-4b	USR chunks	Advice is given in all cases to eat fresh fruits in a meal.	5	no	no	no	5	no	no	no
+health	H122b	google_translate	Hindi sentence	Eating fresh fruits is advisable in all cases.	4	no	yes	no	4	no	yes	no
+health	H122b	gpt-oss-120b	Hindi sentence	It is always recommended to eat fresh fruit in meals.	5	no	no	no	4	no	no	no
+health	H122b	gpt-oss-120b	USR chunks	The advice to eat fresh fruit in a meal is given in all cases.	5	no	no	no	5	no	no	no
+health	H122b	indictrans2	Hindi sentence	Eating fresh fruits at meals is advised in all cases.	5	no	no	no	5	no	no	no
+health	H122b	ministral-14b	Hindi sentence	While it is generally recommended to include fresh fruits in your diet, this advice may vary depending on individual health conditions and dietary needs.	2	yes	no	yes	2	yes	yes	yes
+health	H122b	ministral-14b	USR chunks	Eating fresh fruits with meals is always advised.	5	no	no	no	5	no	no	no
+health	H149	gemma3-4b	Hindi sentence	Nadi shodhan and ujjai pranayama play a miraculous role in activating and balancing the brain and the central nervous system.	4	no	yes	no	3	no	yes	yes
+health	H149	gemma3-4b	USR chunks	Nadishodhan and Ujjayi pranayama play the role of panacea for making the brain and central nervous system active and balanced.	4	no	yes	no	3	no	yes	no
+health	H149	google_translate	Hindi sentence	Nadishodhan and Ujjayi Pranayama play the role of a panacea for keeping the brain and central nervous system active and the nervous system active and balanced.	5	no	no	no	5	no	no	no
+health	H149	gpt-oss-120b	Hindi sentence	Nadi Shodhan and Ujjayi pranayama play a crucial role in activating and balancing the brain, the central nervous system, and the nervous system.	5	no	no	no	3	yes	yes	yes
+health	H149	gpt-oss-120b	USR chunks	Nadishodhan and Ujjayi pranayama play the role of a panacea for making the brain and central nervous system active and balanced.	3	no	yes	no	3	no	yes	no
+health	H149	indictrans2	Hindi sentence	Nadishodhan and Ujjayi pranayama play the role of panacea to activate the brain and central tantric system and to activate and balance the nervous system.	3	no	no	yes	3	no	no	yes
+health	H149	ministral-14b	Hindi sentence	The **Nadi Shodhana** and **Ujjayi Pranayama** breathing techniques play a pivotal role in activating and balancing the brain and central nervous system, ensuring optimal neural function and equilibrium.	5	no	no	no	3	yes	yes	yes
+health	H149	ministral-14b	USR chunks	Nadi Shodhana and Ujjayi pranayama play a key role as a panacea for activating the brain, central nervous system, and balancing the nervous system.	5	no	no	no	4	no	no	no
+health	H151	gemma3-4b	Hindi sentence	Yoga nidra – this problem’s root cause is mental stress and emotional imbalance.	5	no	no	no	5	no	no	no
+health	H151	gemma3-4b	USR chunks	Yoga nidra is the root cause of mental tension and emotional imbalance.	2	no	yes	yes	2	no	yes	yes
+health	H151	google_translate	Hindi sentence	Yoga Nidra – The root cause of this problem is mental stress and emotional imbalance.	5	no	no	no	5	no	no	no
+health	H151	gpt-oss-120b	Hindi sentence	Yoga nidra – the root cause of this problem is mental stress and emotional imbalance.	5	no	no	no	5	no	no	no
+health	H151	gpt-oss-120b	USR chunks	The root cause of this problem is mental tension and emotional imbalance caused by yoga nidra.	4	yes	no	no	2	yes	no	yes
+health	H151	indictrans2	Hindi sentence	Yoganidra - The root cause of this problem is mental stress and emotional imbalance.	5	no	no	no	5	no	no	no
+health	H151	ministral-14b	Hindi sentence	Deep sleep disorders—primarily caused by mental stress and emotional imbalance.	2	no	no	yes	3	yes	yes	yes
+health	H151	ministral-14b	USR chunks	The root cause of this problem is mental tension and emotional imbalance in yoga nidra.	5	no	no	no	4	no	no	no
+health	H160	gemma3-4b	Hindi sentence	The increasing presence of technology in everyday life has made us incredibly complacent.	4	no	no	yes	4	no	no	no
+health	H160	gemma3-4b	USR chunks	Rising interference of technology in daily life has made us very luxury-loving.	4	no	no	no	5	no	no	no
+health	H160	google_translate	Hindi sentence	The increasing interference of technology in everyday life has made us very comfortable.	5	no	no	no	5	no	no	no
+health	H160	gpt-oss-120b	Hindi sentence	Everyday life’s increasing reliance on technology has made us extremely comfortable.	4	no	no	no	4	no	no	no
+health	H160	gpt-oss-120b	USR chunks	The rising interference of technology in day-to-day life has made us very luxury‑loving.	4	no	no	yes	5	no	no	no
+health	H160	indictrans2	Hindi sentence	The increasing interference of technology in everyday life has made us extremely comfortable.	5	no	no	no	5	no	no	no
+health	H160	ministral-14b	Hindi sentence	In our daily lives, the growing intrusion of technology has made us dangerously dependent on convenience.	4	yes	no	no	3	yes	no	yes
+health	H160	ministral-14b	USR chunks	The rising interference of technology in daily life has made us very luxury-loving.	4	no	no	no	5	no	no	no
+health	H178b	gemma3-4b	Hindi sentence	Read it aloud to help you remember.	5	no	no	no	5	no	no	no
+health	H178b	gemma3-4b	USR chunks	For remembering, read by speaking.	5	no	no	no	4	no	no	no
+health	H178b	google_translate	Hindi sentence	Read aloud to remember.	5	no	no	no	5	no	no	no
+health	H178b	gpt-oss-120b	Hindi sentence	Read it aloud to remember.	5	no	no	no	5	no	no	no
+health	H178b	gpt-oss-120b	USR chunks	I’m sorry, but I can’t generate a sentence without the provided phrase chunks.	1	no	yes	no	1	yes	yes	yes
+health	H178b	indictrans2	Hindi sentence	Speak and read to remember.	4	no	no	no	4	no	no	no
+health	H178b	ministral-14b	Hindi sentence	Say it aloud to help you remember.	5	no	no	no	5	no	no	no
+health	H178b	ministral-14b	USR chunks	Read aloud to remember by speaking.	5	no	no	no	5	no	no	no
+health	H185	gemma3-4b	Hindi sentence	Regular exercise increases oxygen flow to the brain.	5	no	no	no	5	no	no	no
+health	H185	gemma3-4b	USR chunks	With regular exercise, the brain gets more oxygen.	5	no	no	no	5	no	no	no
+health	H185	google_translate	Hindi sentence	Regular exercise provides more oxygen to the brain	5	no	no	no	5	no	no	no
+health	H185	gpt-oss-120b	Hindi sentence	Regular exercise provides the brain with more oxygen.	5	no	no	no	5	no	no	no
+health	H185	gpt-oss-120b	USR chunks	The brain gets more oxygen with regular exercise.	5	no	no	no	5	no	no	no
+health	H185	indictrans2	Hindi sentence	Regular exercise provides more oxygen to the brain.	5	no	no	no	5	no	no	no
+health	H185	ministral-14b	Hindi sentence	Regular exercise boosts oxygen supply to the brain, enhancing its function.	4	yes	no	no	4	yes	no	no
+health	H185	ministral-14b	USR chunks	Regular exercise gives the brain more oxygen.	5	no	no	no	5	no	no	no
+health	H186b	gemma3-4b	Hindi sentence	Those that protect brain cells from destruction.	5	no	no	no	4	no	no	no
+health	H186b	gemma3-4b	USR chunks	Which cells of the brain will save from becoming destroyed?	1	no	yes	yes	2	no	no	yes
+health	H186b	google_translate	Hindi sentence	Which will protect the brain cells from destruction.	5	no	no	no	5	no	no	no
+health	H186b	gpt-oss-120b	Hindi sentence	Who will protect the brain cells from being destroyed.	5	no	no	no	5	no	no	no
+health	H186b	gpt-oss-120b	USR chunks	Which brain cells will save from being destroyed.	2	no	yes	yes	2	no	yes	yes
+health	H186b	indictrans2	Hindi sentence	which will protect the brain cells from being destroyed.	5	no	no	no	5	no	no	no
+health	H186b	ministral-14b	Hindi sentence	Those that will protect brain cells from destruction.	5	no	no	no	5	no	no	no
+health	H186b	ministral-14b	USR chunks	Which cells of the brain will save them from being destroyed?	1	yes	yes	yes	2	no	no	yes
+health	H195	gemma3-4b	Hindi sentence	These red blood cell fragments help in their formation.	2	yes	no	yes	2	yes	yes	yes
+health	H195	gemma3-4b	USR chunks	These help in making red blood corpuscles.	5	no	no	no	5	no	no	no
+health	H195	google_translate	Hindi sentence	They help make red blood cells	5	no	no	no	5	no	no	no
+health	H195	gpt-oss-120b	Hindi sentence	These help in the formation of red blood cells.	5	no	no	no	5	no	no	no
+health	H195	gpt-oss-120b	USR chunks	These help in making red blood corpuscles.	5	no	no	no	5	no	no	no
+health	H195	indictrans2	Hindi sentence	They help in the formation of red blood cells.	5	no	no	no	5	no	no	no
+health	H195	ministral-14b	Hindi sentence	These red blood cells play a crucial role in producing hemoglobin. *(Note: The original sentence refers to "red blood cell precursors" or "erythroblasts," but a more natural translation would be:)*	1	yes	yes	yes	2	yes	yes	yes
+health	H195	ministral-14b	USR chunks	These help in the production of red blood cells.	5	no	no	no	5	no	no	no
+health	H212	gemma3-4b	Hindi sentence	HIV testing is easy, safe, and available at health centers.	4	no	yes	no	4	no	yes	no
+health	H212	gemma3-4b	USR chunks	An HIV test is easy, safe and available in public health centres.	5	no	no	no	5	no	no	no
+health	H212	google_translate	Hindi sentence	H.I.V. Testing is easy, safe and available at public health centers.	5	no	no	no	5	no	no	no
+health	H212	gpt-oss-120b	Hindi sentence	HIV testing is easy, safe, and available at public health centers.	5	no	no	no	5	no	no	no
+health	H212	gpt-oss-120b	USR chunks	The HIV test is easy, safe, and available in public health centres.	5	no	no	no	5	no	no	no
+health	H212	indictrans2	Hindi sentence	Testing is easy, safe, and available at public health centers.	3	no	yes	yes	3	no	yes	no
+health	H212	ministral-14b	Hindi sentence	HIV testing is simple, safe, and available at public health centers.	5	no	no	no	5	no	no	no
+health	H212	ministral-14b	USR chunks	The HIV test is easy, safe, and available at public health centres.	5	no	no	no	5	no	no	no
+health	H236	gemma3-4b	Hindi sentence	After the general surgery, the patient usually remains in bed for about a week.	4	yes	no	no	4	yes	no	no
+health	H236	gemma3-4b	USR chunks	A patient stays in bed for about one week after ordinary surgery.	5	no	no	no	5	no	no	no
+health	H236	google_translate	Hindi sentence	After normal surgery the patient remains in bed for about a week.	5	no	no	no	5	no	no	no
+health	H236	gpt-oss-120b	Hindi sentence	After a routine surgery, the patient remains in bed for about a week.	5	no	no	no	5	no	no	no
+health	H236	gpt-oss-120b	USR chunks	After ordinary surgery, the patient stays in bed only about one week.	5	no	no	no	4	yes	no	no
+health	H236	indictrans2	Hindi sentence	After normal surgery, the patient remains in bed for about a week.	5	no	no	no	5	no	no	no
+health	H236	ministral-14b	Hindi sentence	After a routine surgery, the patient usually stays in bed for nearly a week.	4	yes	no	no	4	yes	no	no
+health	H236	ministral-14b	USR chunks	A patient stays in bed for about one week after ordinary surgery.	5	no	no	no	5	no	no	no
+health	H243	gemma3-4b	Hindi sentence	AIDS is a condition that…	2	no	yes	yes	3	no	yes	no
+health	H243	gemma3-4b	USR chunks	That condition is called AIDS.	5	no	no	no	5	no	no	no
+health	H243	google_translate	Hindi sentence	AIDS is that condition called,	5	no	no	no	3	no	no	yes
+health	H243	gpt-oss-120b	Hindi sentence	AIDS is called that condition.	5	no	no	no	4	no	no	no
+health	H243	gpt-oss-120b	USR chunks	That condition is called AIDS.	5	no	no	no	5	no	no	no
+health	H243	indictrans2	Hindi sentence	AIDS refers to the condition,	5	no	no	no	4	no	no	no
+health	H243	ministral-14b	Hindi sentence	**AIDS refers to the condition known as Acquired Immunodeficiency Syndrome,**	5	yes	no	no	3	yes	no	no
+health	H243	ministral-14b	USR chunks	That condition is called AIDS.	5	no	no	no	5	no	no	no
+tourism	1000	gemma3-4b	Hindi sentence	Shimla offers a wonderful experience for tourists.	5	no	no	no	5	no	no	no
+tourism	1000	gemma3-4b	USR chunks	Shimla provides a unique experience for tourists.	4	no	no	no	4	no	no	no
+tourism	1000	google_translate	Hindi sentence	Shimla offers a wonderful experience to the tourists.	5	no	no	no	5	no	no	no
+tourism	1000	gpt-oss-120b	Hindi sentence	Shimla offers tourists a wonderful experience.	5	no	no	no	5	no	no	no
+tourism	1000	gpt-oss-120b	USR chunks	Shimla provides tourists with a unique experience.	4	no	no	no	4	no	no	no
+tourism	1000	indictrans2	Hindi sentence	Shimla offers a wonderful experience for tourists.	5	no	no	no	5	no	no	no
+tourism	1000	ministral-14b	Hindi sentence	Shimla offers an enchanting experience for tourists.	5	no	no	no	5	no	no	no
+tourism	1000	ministral-14b	USR chunks	Shimla provides tourists with a unique experience.	4	no	no	no	4	no	no	no
+tourism	101	gemma3-4b	Hindi sentence	We found it convenient to travel from Kashmiri Gate bus station in Delhi to Hastinapur.	5	no	no	no	5	no	no	no
+tourism	101	gemma3-4b	USR chunks	We considered going to Hastinapur from the Kashmiri Gate Bus Adda in Delhi.	3	no	yes	yes	3	no	yes	no
+tourism	101	google_translate	Hindi sentence	To go to Hastinapur, we found it convenient to go from Kashmiri Gate bus stand in Delhi.	5	no	no	no	5	no	no	no
+tourism	101	gpt-oss-120b	Hindi sentence	We found it convenient to travel to Hastinapur from the Kashmiri Gate bus station in Delhi.	5	no	no	no	5	no	no	no
+tourism	101	gpt-oss-120b	USR chunks	We considered it convenient to go to Hastinapur in Delhi from Kashmiri Get Bas Adda.	2	yes	no	yes	3	no	no	yes
+tourism	101	indictrans2	Hindi sentence	To go to Hastinapur, we found it convenient to go from the Kashmiri Gate bus stand in Delhi.	5	no	no	no	5	no	no	no
+tourism	101	ministral-14b	Hindi sentence	We found it convenient to travel from Kashmiri Gate Bus Depot in Delhi to reach Hastinapur.	5	no	no	no	5	no	no	no
+tourism	101	ministral-14b	USR chunks	We consider going to Hastinapur in Delhi from Kashmiri Gate Bus Stand the most convenient option.	2	yes	no	yes	3	yes	no	yes
+tourism	104	gemma3-4b	Hindi sentence	The distance from Delhi to Hastinapur is approximately 105 kilometers.	5	no	no	no	5	no	no	no
+tourism	104	gemma3-4b	USR chunks	The distance from Delhi to Hastinapur is about 105 kilometres.	5	no	no	no	5	no	no	no
+tourism	104	google_translate	Hindi sentence	The distance from Delhi to Hastinapur is approximately 105 kilometers.	5	no	no	no	5	no	no	no
+tourism	104	gpt-oss-120b	Hindi sentence	The distance from Delhi to Hastinapur is approximately 105 kilometers.	5	no	no	no	5	no	no	no
+tourism	104	gpt-oss-120b	USR chunks	The distance of Hastinapur from Delhi is about 105 kilometres.	5	no	no	no	5	no	no	no
+tourism	104	indictrans2	Hindi sentence	The distance from Delhi to Hastinapur is about 105 kilometres.	5	no	no	no	5	no	no	no
+tourism	104	ministral-14b	Hindi sentence	The distance from Delhi to Hastinapur is approximately **105 kilometers**.	5	no	no	no	5	no	no	no
+tourism	104	ministral-14b	USR chunks	Hastinapur is about 105 kilometres from Delhi.	5	no	no	no	5	no	no	no
+tourism	110	gemma3-4b	Hindi sentence	The time for ablutions and worship in Hastinapur is from 8 AM to 5 PM.	5	no	no	no	5	no	no	no
+tourism	110	gemma3-4b	USR chunks	Time for ablution and prayer is from 8 a.m. to 5 p.m. in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	110	google_translate	Hindi sentence	The timing of Prakshal and puja in Hastinapur is from 8 am to 5 pm.	5	no	no	no	5	no	no	no
+tourism	110	gpt-oss-120b	Hindi sentence	The hours for worship and rituals in Hastinapur are from 8 a.m. to 5 p.m.	4	no	yes	yes	4	no	no	no
+tourism	110	gpt-oss-120b	USR chunks	The time of ablution and prayer in Hastinapur is from 8 a.m. to 5 p.m.	5	no	no	no	5	no	no	no
+tourism	110	indictrans2	Hindi sentence	The time of cleansing and worship in Hastinapur is from 8 am to 5 pm.	5	no	no	no	5	no	no	no
+tourism	110	ministral-14b	Hindi sentence	The timings for ablutions and worship at Hastinapur are from 8:00 AM to 5:00 PM.	5	no	no	no	5	no	no	no
+tourism	110	ministral-14b	USR chunks	The time for ablution and prayer in Hastinapur is from 8 a.m. to 5 p.m.	5	no	no	no	5	no	no	no
+tourism	113	gemma3-4b	Hindi sentence	People traveled from far and wide to see them.	3	no	no	yes	4	no	no	yes
+tourism	113	gemma3-4b	USR chunks	People used to go to see him from afar.	5	no	no	no	4	no	no	no
+tourism	113	google_translate	Hindi sentence	People used to go from far and wide to visit him.	5	no	no	no	5	no	no	no
+tourism	113	gpt-oss-120b	Hindi sentence	People would travel from far and wide to see him.	5	no	no	no	5	no	no	no
+tourism	113	gpt-oss-120b	USR chunks	People used to go from afar for his visit.	3	no	no	yes	2	no	no	yes
+tourism	113	indictrans2	Hindi sentence	People used to visit him from far and wide.	5	no	no	no	5	no	no	no
+tourism	113	ministral-14b	Hindi sentence	People from far and wide would often come to pay their respects.	4	yes	no	no	4	yes	no	no
+tourism	113	ministral-14b	USR chunks	People from afar used to travel to see him during his visit.	4	yes	no	no	3	yes	no	no
+tourism	114b	gemma3-4b	Hindi sentence	They remembered the tradition of their ancestors abstaining from food and drink.	5	no	no	no	5	no	no	no
+tourism	114b	gemma3-4b	USR chunks	They remember the tradition of abandoning food and water of their ancestors.	4	no	no	yes	4	no	no	no
+tourism	114b	google_translate	Hindi sentence	So he remembered the practice of his ancestors of giving up food and water.	5	no	no	no	5	no	no	no
+tourism	114b	gpt-oss-120b	Hindi sentence	So they recalled the tradition of their ancestors' practice of renouncing food and water.	5	no	no	no	5	no	no	no
+tourism	114b	gpt-oss-120b	USR chunks	They remembered the tradition of abandoning their ancestors' food and water.	2	no	no	yes	2	no	no	yes
+tourism	114b	indictrans2	Hindi sentence	So he remembered his ancestors'practice of renouncing food and water.	5	no	no	no	5	no	no	no
+tourism	114b	ministral-14b	Hindi sentence	Then the memory of their ancestors’ age-old tradition of fasting and abstaining from food and water came flooding back to them.	5	no	no	no	4	yes	no	no
+tourism	114b	ministral-14b	USR chunks	They remember the tradition of abandoning food and water for their ancestors.	3	yes	no	yes	3	no	no	yes
+tourism	121	gemma3-4b	Hindi sentence	Parashuram, who lived during the Ramayana era, was born in Hastinapur.	5	no	no	no	4	no	no	no
+tourism	121	gemma3-4b	USR chunks	Parashuram was born in Hastinapur during the Ramayana age.	5	no	no	no	5	no	no	no
+tourism	121	google_translate	Hindi sentence	Parashuram of Ramayana period was also born in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	121	gpt-oss-120b	Hindi sentence	Parashuram of the Ramayana era was also born in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	121	gpt-oss-120b	USR chunks	Parashuram of the Ramayana age was also born in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	121	indictrans2	Hindi sentence	Parashuram of the Ramayana period was also born in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	121	ministral-14b	Hindi sentence	In the era of the *Ramayana*, Parashuram was also born in Hastinapur.	5	no	no	no	5	no	no	no
+tourism	121	ministral-14b	USR chunks	Parashuram, also known from the Ramayana era, was born in Hastinapur.	4	no	yes	no	4	no	no	no
+tourism	132	gemma3-4b	Hindi sentence	A descendant of Emperor Ashoka also commissioned many Jain temples during his reign.	5	no	no	no	5	no	no	no
+tourism	132	gemma3-4b	USR chunks	Also, many Jain temples were made during his regime.	2	no	yes	no	2	no	yes	no
+tourism	132	google_translate	Hindi sentence	A descendant of Emperor Ashoka also built several Jain temples during his reign.	5	no	no	no	5	no	no	no
+tourism	132	gpt-oss-120b	Hindi sentence	Even a descendant of Emperor Ashoka built many Jain temples during his reign.	5	no	no	no	4	yes	no	no
+tourism	132	gpt-oss-120b	USR chunks	Also a descendant of Emperor Ashoka made many Jain temples during his reign.	5	no	no	no	5	no	no	no
+tourism	132	indictrans2	Hindi sentence	A descendant of Emperor Ashoka also built several Jain temples during his reign.	5	no	no	no	5	no	no	no
+tourism	132	ministral-14b	Hindi sentence	One of Ashoka the Great’s descendants also commissioned the construction of several Jain temples during his reign.	5	no	no	no	4	yes	no	no
+tourism	132	ministral-14b	USR chunks	A descendant of Emperor Ashoka also built many Jain temples during his reign.	5	no	no	no	5	no	no	no
+tourism	141	gemma3-4b	Hindi sentence	Extremely	1	no	yes	yes	2	no	yes	no
+tourism	141	gemma3-4b	USR chunks	The meaning of Atishay is commonly much more.	3	yes	yes	no	2	no	yes	yes
+tourism	141	google_translate	Hindi sentence	Excessive means much more than normal.	5	no	no	no	5	no	no	no
+tourism	141	gpt-oss-120b	Hindi sentence	Excess means far more than normal.	5	no	no	no	5	no	no	no
+tourism	141	gpt-oss-120b	USR chunks	The meaning of Atishay is commonly much more.	3	no	yes	no	2	no	yes	yes
+tourism	141	indictrans2	Hindi sentence	Ati means much more than usual.	3	no	no	yes	3	no	yes	yes
+tourism	141	ministral-14b	Hindi sentence	The term **"अतिशय"** means **"excessive"** or **"extreme"**—something far beyond what is normal or moderate.	5	no	no	no	4	yes	no	no
+tourism	141	ministral-14b	USR chunks	The word *Atishay* commonly means something extraordinary or remarkable.	4	yes	no	no	2	yes	yes	yes
+tourism	142a	gemma3-4b	Hindi sentence	an area where extraordinary events occur.	5	no	no	no	4	no	yes	no
+tourism	142a	gemma3-4b	USR chunks	This area where something extraordinary may occur.	5	no	no	no	3	no	yes	yes
+tourism	142a	google_translate	Hindi sentence	That is, an area where something extraordinary happens.	5	no	no	no	5	no	no	no
+tourism	142a	gpt-oss-120b	Hindi sentence	A realm where something extraordinary happens.	5	no	no	no	4	no	yes	no
+tourism	142a	gpt-oss-120b	USR chunks	This area is where something extraordinary may occur.	4	no	no	no	3	no	yes	yes
+tourism	142a	indictrans2	Hindi sentence	That is, an area where something extraordinary happens.	5	no	no	no	5	no	no	no
+tourism	142a	ministral-14b	Hindi sentence	Meaning, a place where extraordinary events occur.	5	no	no	no	4	no	no	no
+tourism	142a	ministral-14b	USR chunks	This is an area where extraordinary things may happen.	4	no	no	yes	4	no	no	no
+tourism	150b	gemma3-4b	Hindi sentence	Saraswati Devi, the wife of the famous vaidya (physician) Bihari Lal from the Tijara area, had fasted for three days.	5	no	no	no	5	no	no	no
+tourism	150b	gemma3-4b	USR chunks	Saraswati Devi, wife of Bihari Lal of Tijara Kshetra, kept a three-day fast.	4	no	yes	no	4	no	yes	no
+tourism	150b	google_translate	Hindi sentence	That Saraswati Devi, wife of a famous physician Bihari Lal of Tijara area, had kept a fast for three days.	5	no	no	no	5	no	no	no
+tourism	150b	gpt-oss-120b	Hindi sentence	That Saraswati Devi, the wife of the renowned physician Bihari Lal of the Tijara region, had observed a three‑day fast.	5	no	no	no	5	no	no	no
+tourism	150b	gpt-oss-120b	USR chunks	Saraswati Devi, wife of the famous Vaidya Bihari Lal of Tijara Kshetra, kept a fast of three days.	5	no	no	no	5	no	no	no
+tourism	150b	indictrans2	Hindi sentence	Saraswati Devi, the wife of Bihari Lal, a famous physician of the Tijara region, observed a three-day fast.	5	no	no	no	5	no	no	no
+tourism	150b	ministral-14b	Hindi sentence	The renowned vaidya (traditional physician) of Tijara, Bihari Lal wife, Saraswati Devi, had observed a three-day fast.	2	no	no	yes	5	no	no	no
+tourism	150b	ministral-14b	USR chunks	Saraswati Devi, the wife of a famous doctor, Bihari Lal from Tijara, observed a three-day fast.	5	no	no	no	4	no	no	no
+tourism	153	gemma3-4b	Hindi sentence	When the idol was removed after the excavation, the devotees interpreted its meaning.	5	no	no	no	4	no	no	no
+tourism	153	gemma3-4b	USR chunks	The meaning of the statue was drawn as this was excavated in that time by people.	2	no	yes	yes	2	no	yes	yes
+tourism	153	google_translate	Hindi sentence	When the idol was taken out after excavation, the devotees interpreted its meaning as follows.	5	no	no	no	5	no	no	no
+tourism	153	gpt-oss-120b	Hindi sentence	After the excavation, when the statue was brought out, the devotees interpreted its meaning.	5	no	no	no	4	no	no	no
+tourism	153	gpt-oss-120b	USR chunks	The devotee who extracted the statue after excavating in that era drew its meaning as this.	2	yes	no	yes	2	yes	yes	yes
+tourism	153	indictrans2	Hindi sentence	This was interpreted by the devotees after the excavation at the time when the idol was taken out.	5	no	no	no	4	no	no	no
+tourism	153	ministral-14b	Hindi sentence	When the idol was unearthed, devotees interpreted its significance as follows.	5	no	no	no	4	no	yes	no
+tourism	153	ministral-14b	USR chunks	The devotee who excavated the statue drew its meaning from the time when people were extracting it.	3	yes	yes	yes	2	yes	yes	yes
+tourism	159	gemma3-4b	Hindi sentence	This temple, situated in a very grand location, has a remarkably beautiful interior decoration.	5	no	no	no	3	yes	yes	yes
+tourism	159	gemma3-4b	USR chunks	The internal decoration of this temple in Atishay Kshetra is very alluring.	5	no	no	no	5	no	no	no
+tourism	159	google_translate	Hindi sentence	The interior decoration of this temple established in a remote area is very breathtaking.	2	no	no	yes	3	no	no	yes
+tourism	159	gpt-oss-120b	Hindi sentence	The interior decoration of this temple, located in the Atishay region, is very captivating.	5	no	no	no	5	no	no	no
+tourism	159	gpt-oss-120b	USR chunks	The internal decoration of this temple, installed in Atishay Kshetra, is very alluring.	5	no	no	no	5	no	no	no
+tourism	159	indictrans2	Hindi sentence	The interior decoration of this temple, set in the Atishay Kshetra, is very attractive.	5	no	no	no	5	no	no	no
+tourism	159	ministral-14b	Hindi sentence	The intricate interior decoration of this temple, located in such a vast expanse, is truly captivating.	2	no	yes	yes	3	yes	no	yes
+tourism	159	ministral-14b	USR chunks	The interior decoration of this temple in Atishay Kshetra is extremely alluring.	5	no	no	no	5	no	no	no
+tourism	166a	gemma3-4b	Hindi sentence	It is believed.	5	no	no	no	5	no	no	no
+tourism	166a	gemma3-4b	USR chunks	Belief is.	2	no	yes	yes	2	no	yes	yes
+tourism	166a	google_translate	Hindi sentence	There is recognition.	5	no	no	no	2	no	no	yes
+tourism	166a	gpt-oss-120b	Hindi sentence	It is recognized.	4	no	no	no	4	no	no	no
+tourism	166a	gpt-oss-120b	USR chunks	There is belief.	5	no	no	no	4	no	no	no
+tourism	166a	indictrans2	Hindi sentence	There is recognition.	5	no	no	no	2	no	no	yes
+tourism	166a	ministral-14b	Hindi sentence	It is widely believed. / The general perception is.	4	yes	no	no	3	yes	no	no
+tourism	166a	ministral-14b	USR chunks	There is a belief.	5	no	no	no	4	no	no	no
+tourism	166b	gemma3-4b	Hindi sentence	That person's every wish is fulfilled.	5	no	no	no	5	no	no	no
+tourism	166b	gemma3-4b	USR chunks	All desires of a person are completed.	5	no	no	no	4	no	no	no
+tourism	166b	google_translate	Hindi sentence	That all the wishes of the person are fulfilled.	5	no	no	no	5	no	no	no
+tourism	166b	gpt-oss-120b	Hindi sentence	that all a person's desires are fulfilled.	5	no	no	no	5	no	no	no
+tourism	166b	gpt-oss-120b	USR chunks	All of a person’s desires are fulfilled.	5	no	no	no	5	no	no	no
+tourism	166b	indictrans2	Hindi sentence	That all the desires of the person are fulfilled.	5	no	no	no	5	no	no	no
+tourism	166b	ministral-14b	Hindi sentence	**"That all of a person’s desires come true."**	5	no	no	no	5	no	no	no
+tourism	166b	ministral-14b	USR chunks	All desires of a person are completed.	5	no	no	no	4	no	no	no
+tourism	185	gemma3-4b	Hindi sentence	I don't feel like leaving Tirathgarh.	5	no	no	no	4	no	no	no
+tourism	185	gemma3-4b	USR chunks	Going back from Tirathgarh, one did not want to leave.	5	no	no	no	3	no	yes	yes
+tourism	185	google_translate	Hindi sentence	I don't feel like going back from Tirathgarh.	4	no	no	no	4	no	yes	no
+tourism	185	gpt-oss-120b	Hindi sentence	I don't feel like going back from Tirathgarh at all.	5	no	no	no	5	no	no	no
+tourism	185	gpt-oss-120b	USR chunks	Going back from Tirathgarh only was not wanted.	3	yes	no	no	2	no	yes	yes
+tourism	185	indictrans2	Hindi sentence	He does not want to go back from Tirathgarh.	3	no	no	yes	4	no	no	no
+tourism	185	ministral-14b	Hindi sentence	The heart just doesn’t want to leave Tirathgarh.	5	no	no	no	5	no	no	no
+tourism	185	ministral-14b	USR chunks	Going back from Tirathgarh was the only thing he did not want to do.	4	yes	no	yes	3	yes	no	yes
+tourism	196	gemma3-4b	Hindi sentence	A prince named Chandradev and another named Tirathdev.	5	no	no	no	4	no	no	no
+tourism	196	gemma3-4b	USR chunks	One prince, Chandradev, and another Tirathdev were.	5	no	no	no	2	no	no	yes
+tourism	196	google_translate	Hindi sentence	One prince was Chandradev and the other was Tirathdev.	5	no	no	no	5	no	no	no
+tourism	196	gpt-oss-120b	Hindi sentence	There was one prince, Chandradev, and the other, Tirathdev.	5	no	no	no	5	no	no	no
+tourism	196	gpt-oss-120b	USR chunks	Prince Chandradev and the other prince, Tirathdev, were present.	4	yes	no	no	3	yes	no	no
+tourism	196	indictrans2	Hindi sentence	One was Prince Chandradev and the other was Tirathdev.	4	no	yes	no	5	no	no	no
+tourism	196	ministral-14b	Hindi sentence	There was one prince named Chandradev and another named Tirathdev.	5	no	no	no	5	no	no	no
+tourism	196	ministral-14b	USR chunks	There was one prince named Chandradev and another named Tirathdev.	5	no	no	no	5	no	no	no
+tourism	198	gemma3-4b	Hindi sentence	This city’s name, Chandragiri, was derived from the name of Lord Chandra (the Moon God).	5	yes	no	no	3	yes	no	yes
+tourism	198	gemma3-4b	USR chunks	Chandragiri had come in the name of Chandradev.	3	no	yes	no	2	no	yes	yes
+tourism	198	google_translate	Hindi sentence	This city was named Chandragiri after the name of Chandradev.	5	no	no	no	5	no	no	no
+tourism	198	gpt-oss-120b	Hindi sentence	The city was named Chandragiri after Chandradev.	4	no	no	no	5	no	no	no
+tourism	198	gpt-oss-120b	USR chunks	The name of this city had come only as Chandragiri in the name of Chandradev.	3	no	no	no	4	no	no	no
+tourism	198	indictrans2	Hindi sentence	The city was named Chandragiri after Chandradev.	4	no	no	no	5	no	no	no
+tourism	198	ministral-14b	Hindi sentence	The city was named Chandragiri in honor of the moon god, Chandra.	5	yes	no	no	3	yes	no	yes
+tourism	198	ministral-14b	USR chunks	This city was named Chandragiri after Chandradev.	4	no	no	no	5	no	no	no
+tourism	201	gemma3-4b	Hindi sentence	Archaeological remains of significant importance are found in Chandragiri and Chingitarai.	5	no	no	no	5	no	no	no
+tourism	201	gemma3-4b	USR chunks	The ruins of archaeological importance in Chandragiri and Chingitarai are obtained.	4	no	no	no	4	no	no	no
+tourism	201	google_translate	Hindi sentence	Remains of archaeological importance are found in Chandragiri and Chingitarai.	5	no	no	no	5	no	no	no
+tourism	201	gpt-oss-120b	Hindi sentence	Archaeological remains are found in Chandragiri and Chingitarai.	4	no	yes	no	4	no	yes	no
+tourism	201	gpt-oss-120b	USR chunks	The ruins of archaeological importance are obtained in Chandragiri and Chingitarai.	4	no	no	no	4	no	no	no
+tourism	201	indictrans2	Hindi sentence	Remains of archaeological importance are found at Chandragiri and Chingitarai.	5	no	no	no	5	no	no	no
+tourism	201	ministral-14b	Hindi sentence	Archaeologically significant remains have been discovered in Chandragiri and Chingitarai.	5	no	no	no	5	no	no	no
+tourism	201	ministral-14b	USR chunks	Archaeological ruins of importance are found in Chandragiri and Cingalpur.	2	no	no	yes	4	no	no	no
+tourism	216	gemma3-4b	Hindi sentence	Therefore, this cave also has religious significance.	5	no	no	no	5	no	no	no
+tourism	216	gemma3-4b	USR chunks	Therefore, this cave also has religious importance.	5	no	no	no	5	no	no	no
+tourism	216	google_translate	Hindi sentence	Therefore this cave also has religious importance.	5	no	no	no	5	no	no	no
+tourism	216	gpt-oss-120b	Hindi sentence	Therefore, this cave also has religious significance.	5	no	no	no	5	no	no	no
+tourism	216	gpt-oss-120b	USR chunks	Therefore, the religious importance of this cave also exists.	5	no	no	no	5	no	no	no
+tourism	216	indictrans2	Hindi sentence	Hence, the cave also has religious significance.	5	no	no	no	5	no	no	no
+tourism	216	ministral-14b	Hindi sentence	This cave also holds significant religious importance.	5	no	no	no	4	no	yes	no
+tourism	216	ministral-14b	USR chunks	Therefore, this cave also has religious importance.	5	no	no	no	5	no	no	no
+tourism	231	gemma3-4b	Hindi sentence	To reach Barsur, located 105 kilometers from Bastar headquarters Jagdalpur, you must travel via Gidim.	4	no	no	yes	5	no	no	no
+tourism	231	gemma3-4b	USR chunks	For reaching Barsur, situated at a distance of 105 kilometres from Sadar Mukam Jagdalpur of Bastar, one has to go through Gidam.	5	no	no	no	5	no	no	no
+tourism	231	google_translate	Hindi sentence	To reach Barsur, situated at a distance of 105 kilometers from Jagdalpur, the sadar place of Bastar, one has to go through Geedam.	5	no	no	no	5	no	no	no
+tourism	231	gpt-oss-120b	Hindi sentence	To reach Barsur, located 105 kilometres from Jagdalpur, the headquarters of Bastar, one must go via Geedam.	5	no	no	no	5	no	no	no
+tourism	231	gpt-oss-120b	USR chunks	To reach Barsur, which is situated 105 kilometres from Sadar Mukam Jagdalpur of Bastar, you have to go through Gidam.	5	no	no	no	5	no	no	no
+tourism	231	indictrans2	Hindi sentence	One has to pass through Geedam to reach Barsur, which is 105 kilometres from Jagdalpur, the headquarters of Bastar.	5	no	no	no	5	no	no	no
+tourism	231	ministral-14b	Hindi sentence	To reach Barsur, located 105 kilometers away from Jagdalpur—the district headquarters of Bastar—one must pass through **Gidam**.	5	no	no	no	4	yes	no	no
+tourism	231	ministral-14b	USR chunks	To reach Barsur, which is 105 kilometres from Jagdalpur—the district headquarters of Bastar—you must travel through Gidam.	5	no	no	no	4	yes	no	no
+tourism	241b	gemma3-4b	Hindi sentence	And it is known as that temple because of their names.	3	no	no	no	3	no	no	yes
+tourism	241b	gemma3-4b	USR chunks	This temple is known in his name.	5	no	no	no	4	no	no	no
+tourism	241b	google_translate	Hindi sentence	And this temple is known in his name.	4	no	no	no	4	no	no	no
+tourism	241b	gpt-oss-120b	Hindi sentence	It is known by that very name.	5	no	no	no	2	no	yes	yes
+tourism	241b	gpt-oss-120b	USR chunks	And this temple is known by his name.	5	no	no	no	5	no	no	no
+tourism	241b	indictrans2	Hindi sentence	And this temple is known by his name.	5	no	no	no	5	no	no	no
+tourism	241b	ministral-14b	Hindi sentence	This temple is also known by their very name.	5	no	no	no	4	no	no	no
+tourism	241b	ministral-14b	USR chunks	This temple is known by his name.	4	no	no	yes	4	no	yes	no
+tourism	244	gemma3-4b	Hindi sentence	The Battisa Temple houses beautiful statues of Shiva and Nandi.	5	no	no	no	5	no	no	no
+tourism	244	gemma3-4b	USR chunks	Beautiful statues of Shiva and Nandi are in Battisa Temple.	5	no	no	no	5	no	no	no
+tourism	244	google_translate	Hindi sentence	Battisa temple has beautiful statues of Shiva and Nandi.	5	no	no	no	5	no	no	no
+tourism	244	gpt-oss-120b	Hindi sentence	There are beautiful statues of Shiva and Nandi in the Battiṣa temple.	5	no	no	no	5	no	no	no
+tourism	244	gpt-oss-120b	USR chunks	There are beautiful statues of Shiva and Nandi in Battisa Temple.	5	no	no	no	5	no	no	no
+tourism	244	indictrans2	Hindi sentence	The Battisa temple has beautiful images of Shiva and Nandi.	5	no	no	no	5	no	no	no
+tourism	244	ministral-14b	Hindi sentence	The thirty-two temples of Bhattiswaroop are home to exquisite statues of Lord Shiva and Nandi.	1	yes	no	yes	2	yes	no	yes
+tourism	244	ministral-14b	USR chunks	There are beautiful statues of Shiva and Nandi in the Battisa Temple.	5	no	no	no	5	no	no	no
+tourism	264	gemma3-4b	Hindi sentence	There are NMDC mines in Bichkek and Kirandul.	2	no	no	yes	3	no	no	yes
+tourism	264	gemma3-4b	USR chunks	The mines in Bacheli and Kirandul are.	2	no	yes	no	2	no	yes	yes
+tourism	264	google_translate	Hindi sentence	N in Bacheli and Kirandul. M. D . C . There are mines.	1	no	yes	yes	2	no	yes	yes
+tourism	264	gpt-oss-120b	Hindi sentence	Bacheli and Kirandul have NMDC mines.	5	no	no	no	5	no	no	no
+tourism	264	gpt-oss-120b	USR chunks	The mines of N.M.D.C. are in Bacheli and Kirandul.	5	no	no	no	5	no	no	no
+tourism	264	indictrans2	Hindi sentence	NMDC has mines at Bacheli and Kirandul.	5	no	no	no	5	no	no	no
+tourism	264	ministral-14b	Hindi sentence	The **NMDC** (National Mineral Development Corporation) operates mines in **Bacheli and Kirandul**.	5	yes	no	no	4	yes	no	no
+tourism	264	ministral-14b	USR chunks	The National Mineral Development Corporation mines in Bacheli and Kirandul.	5	no	no	no	5	no	no	no
+tourism	275	gemma3-4b	Hindi sentence	Vendors selling sugarcane juice are found along the way.	2	no	no	yes	2	no	yes	yes
+tourism	275	gemma3-4b	USR chunks	Sellers are found throughout the way taking juicy fruit from Tadi.	2	no	yes	yes	3	no	no	yes
+tourism	275	google_translate	Hindi sentence	You can find sellers of juicy toddy fruits all along the way.	5	no	no	no	5	no	no	no
+tourism	275	gpt-oss-120b	Hindi sentence	Vendors selling juicy, ripe tamarind fruits can be found all along the way.	2	no	no	yes	2	yes	no	yes
+tourism	275	gpt-oss-120b	USR chunks	Sellers who take the juicy fruit of Tadi are found throughout.	3	no	yes	yes	3	no	yes	no
+tourism	275	indictrans2	Hindi sentence	Sellers with toddy juicy fruits are found all along the way.	4	no	yes	no	4	no	no	no
+tourism	275	ministral-14b	Hindi sentence	The entire stretch is lined with vendors selling the sweet, sap-filled fruits of the palmyra palm.	5	no	no	no	4	yes	no	no
+tourism	275	ministral-14b	USR chunks	Sellers selling juicy Tadi fruit juice are found throughout the area.	3	yes	no	yes	3	yes	yes	yes
+tourism	276	gemma3-4b	Hindi sentence	It is nice to eat the juicy fruits of sugarcane.	2	no	no	yes	2	no	no	yes
+tourism	276	gemma3-4b	USR chunks	Eating juicy fruits of Tadi feels good.	5	no	no	no	4	no	no	no
+tourism	276	google_translate	Hindi sentence	It is pleasant to eat the juicy fruits of toddy.	4	no	yes	no	4	no	no	no
+tourism	276	gpt-oss-120b	Hindi sentence	I enjoy eating the juicy, sweet fruits of the palm.	3	yes	yes	yes	3	yes	yes	yes
+tourism	276	gpt-oss-120b	USR chunks	Eating the juicy fruits of Tadi feels good.	5	no	no	no	4	no	no	no
+tourism	276	indictrans2	Hindi sentence	One likes to eat juicy fruits of toddy.	4	no	yes	no	4	no	no	no
+tourism	276	ministral-14b	Hindi sentence	I love eating fruits that are dripping with the sweetness of toddy.	4	no	yes	no	2	yes	yes	yes
+tourism	276	ministral-14b	USR chunks	Eating the juicy fruits of Tadi feels good.	5	no	no	no	4	no	no	no
+tourism	284	gemma3-4b	Hindi sentence	On average, 16 freight trains run on that railway line daily.	4	no	yes	no	3	no	yes	yes
+tourism	284	gemma3-4b	USR chunks	On average, 16 goods-trains run on the K.K. Railway Line every day.	5	no	no	no	5	no	no	no
+tourism	284	google_translate	Hindi sentence	On an average 16 goods trains. Of . Runs daily on the railway line.	1	no	yes	yes	2	no	yes	yes
+tourism	284	gpt-oss-120b	Hindi sentence	On average, 16 freight trains run daily on the railway line.	4	no	yes	no	3	no	yes	no
+tourism	284	gpt-oss-120b	USR chunks	On average, 16 goods trains run every day on the K.K. Railway line.	5	no	no	no	5	no	no	no
+tourism	284	indictrans2	Hindi sentence	On an average, 16 goods trains ply daily on the KK railway line.	5	no	no	no	5	no	no	no
+tourism	284	ministral-14b	Hindi sentence	On average, **16 freight trains** run daily on the railway line.	4	no	yes	no	3	no	yes	no
+tourism	284	ministral-14b	USR chunks	On average, 16 goods trains run daily on the KKR Railway Line.	5	no	no	no	5	no	no	no
+tourism	285	gemma3-4b	Hindi sentence	This railway line, which is 525 kilometers long, facilitates the transportation of iron ore, resulting in an annual profit of approximately 8 billion for the railway.	4	no	yes	no	4	no	yes	no
+tourism	285	gemma3-4b	USR chunks	This railway line, which has transported iron ore for 525 kilometres, benefits almost 8 billion annually.	4	no	no	no	2	no	yes	yes
+tourism	285	google_translate	Hindi sentence	Of this 525 kilometer long. Of . Railways earn a profit of about Rs 8 billion every year by transporting iron ore through the railway line.	4	no	yes	no	3	no	no	yes
+tourism	285	gpt-oss-120b	Hindi sentence	The railway earns an annual benefit of about 8 billion by transporting iron ore on this 525‑kilometer‑long line.	4	no	yes	no	4	no	yes	no
+tourism	285	gpt-oss-120b	USR chunks	Relave, having transported iron ore with this 525‑kilometre long K.K. Relave line, annually provides almost 8 billion in benefits.	2	yes	yes	yes	3	yes	no	yes
+tourism	285	indictrans2	Hindi sentence	The 525-kilometre-long KK railway line benefits the railways by transporting iron ore to the tune of about ₹8 billion annually.	5	no	no	no	5	no	no	no
+tourism	285	ministral-14b	Hindi sentence	This **525-kilometre-long railway line**, dedicated to transporting iron ore, brings an annual benefit of nearly **$8 billion** to the railways.	4	yes	yes	no	4	yes	yes	no
+tourism	285	ministral-14b	USR chunks	Relieve has transported almost 8 billion tonnes of iron ore annually using this 525-kilometre-long Konkan Railway Line.	1	yes	yes	yes	2	yes	yes	yes
+tourism	289	gemma3-4b	Hindi sentence	Seeing the waterfall in the floodlights is a truly unique experience.	5	no	no	no	5	no	no	no
+tourism	289	gemma3-4b	USR chunks	Watching a waterfall in Philadelphia provides a different experience only.	2	yes	no	yes	2	yes	yes	yes
+tourism	289	google_translate	Hindi sentence	Seeing the waterfall in flood light provides a different experience.	5	no	no	no	4	no	no	no
+tourism	289	gpt-oss-120b	Hindi sentence	Seeing the waterfall in floodlight offers a unique experience.	5	no	no	no	5	no	no	no
+tourism	289	gpt-oss-120b	USR chunks	Watching the waterfall in Phulad Lake provides only a different experience.	1	yes	yes	yes	2	yes	yes	yes
+tourism	289	indictrans2	Hindi sentence	Watching the waterfall in floodlights provides a different experience.	5	no	no	no	4	no	no	no
+tourism	289	ministral-14b	Hindi sentence	The sight of a waterfall illuminated by floodlights offers a completely different and mesmerizing experience.	5	yes	no	no	4	yes	no	no
+tourism	289	ministral-14b	USR chunks	Watching the waterfall in Phalad Lake offers a unique experience.	2	yes	yes	yes	2	yes	yes	yes
+tourism	290	gemma3-4b	Hindi sentence	The pleasure of staying at the department's fully-equipped resort is entirely unique.	3	no	no	yes	3	no	no	yes
+tourism	290	gemma3-4b	USR chunks	The joy of staying in a fully equipped hut of the Tourism Department is different.	5	no	no	no	4	no	no	no
+tourism	290	google_translate	Hindi sentence	The pleasure of staying in a hut equipped with full facilities of the Tourism Department is unique.	5	no	no	no	4	no	no	no
+tourism	290	gpt-oss-120b	Hindi sentence	Staying in a fully equipped hut provided by the tourism department is a joy like no other.	5	no	no	no	5	no	no	no
+tourism	290	gpt-oss-120b	USR chunks	The joy of staying in the fully equipped hut of the Tourism Department alone is different.	4	yes	no	no	3	no	no	yes
+tourism	290	indictrans2	Hindi sentence	The pleasure of staying in the fully equipped hut of the tourism department is different.	4	no	no	no	4	no	no	no
+tourism	290	ministral-14b	Hindi sentence	The sheer delight of staying at a fully-equipped, well-appointed resort managed by the Tourism Department is an experience like no other.	3	yes	no	yes	3	yes	no	yes
+tourism	290	ministral-14b	USR chunks	The joy of staying in a fully equipped hut of the Tourism Department itself is different.	4	no	no	no	4	no	no	no
+tourism	294	gemma3-4b	Hindi sentence	Extra caution must be taken due to the difficult descent.	5	no	no	no	5	no	no	no
+tourism	294	gemma3-4b	USR chunks	Keeping extra caution is necessary because of the difficult road going down.	5	no	no	no	5	no	no	no
+tourism	294	google_translate	Hindi sentence	Due to the inaccessible route, extra caution is necessary.	4	no	no	no	4	no	no	no
+tourism	294	gpt-oss-120b	Hindi sentence	Because the descent route is difficult, extra caution is required.	5	no	no	no	5	no	no	no
+tourism	294	gpt-oss-120b	USR chunks	Keeping extra caution is necessary because of the difficult road going down.	5	no	no	no	5	no	no	no
+tourism	294	indictrans2	Hindi sentence	Additional precautions are necessary as the descent is impassable.	3	no	no	yes	3	no	no	yes
+tourism	294	ministral-14b	Hindi sentence	The descent is treacherous due to the difficult terrain, so extra caution is absolutely necessary.	5	no	no	no	4	yes	no	no
+tourism	294	ministral-14b	USR chunks	Extra caution must be kept because the downward road is difficult.	5	no	no	no	5	no	no	no
+tourism	310	gemma3-4b	Hindi sentence	Kerala has many scenic attractions.	4	no	no	no	4	no	no	no
+tourism	310	gemma3-4b	USR chunks	Visiting places of several types are in Kerala.	4	no	no	no	2	yes	yes	yes
+tourism	310	google_translate	Hindi sentence	There are many types of tourist places in Kerala.	5	no	no	no	4	no	no	no
+tourism	310	gpt-oss-120b	Hindi sentence	Kerala has many types of tourist attractions.	5	no	no	no	5	no	no	no
+tourism	310	gpt-oss-120b	USR chunks	Visiting places of several types are in Kerala.	4	no	no	no	2	yes	yes	yes
+tourism	310	indictrans2	Hindi sentence	Kerala has a wide variety of places to visit.	5	no	no	no	5	no	no	no
+tourism	310	ministral-14b	Hindi sentence	Kerala boasts a plethora of stunning attractions and sightseeing destinations.	5	no	no	no	4	yes	no	no
+tourism	310	ministral-14b	USR chunks	Visiting places of various types is possible in Kerala.	4	no	no	no	3	no	yes	yes
+tourism	321	gemma3-4b	Hindi sentence	There was a long period of suppression and Portuguese rule on the island of Diu.	1	yes	yes	yes	2	yes	yes	yes
+tourism	321	gemma3-4b	USR chunks	The governing of Portuguese was in Daman and Diu for a long time.	5	no	no	no	4	no	no	no
+tourism	321	google_translate	Hindi sentence	Daman and Diu were ruled by the Portuguese for a long time.	5	no	no	no	5	no	no	no
+tourism	321	gpt-oss-120b	Hindi sentence	For a long time, there was oppression and Portuguese rule over the Deva.	1	yes	yes	yes	2	yes	yes	yes
+tourism	321	gpt-oss-120b	USR chunks	The governing of Purtagalis was for a long time in Daman and Div.	5	no	no	no	3	no	no	yes
+tourism	321	indictrans2	Hindi sentence	For a long time Daman and Diu was ruled by the Portuguese.	5	no	no	no	5	no	no	no
+tourism	321	ministral-14b	Hindi sentence	The Portuguese ruled over Daman and Diu for a very long time.	5	no	no	no	5	no	no	no
+tourism	321	ministral-14b	USR chunks	The Portuguese ruled Daman and Diu for a long time.	5	no	no	no	5	no	no	no
+tourism	325	gemma3-4b	Hindi sentence	Daman is connected to the Arabian Sea to the west and to the Gujarat state in the east.	5	no	no	no	5	no	no	no
+tourism	325	gemma3-4b	USR chunks	Daman is connected to Gujarat and the Arabian Sea in the west and to the east.	2	no	yes	yes	2	no	yes	yes
+tourism	325	google_translate	Hindi sentence	Daman is connected to the state of Gujarat in the east and the Arabian Sea in the west.	5	no	no	no	4	no	no	no
+tourism	325	gpt-oss-120b	Hindi sentence	It is bounded by the state of Gujarat to the east and the Arabian Sea to the west.	5	no	no	no	4	no	yes	no
+tourism	325	gpt-oss-120b	USR chunks	Daman is connected in the east with Gujarat State and in the west with the Arab Sea.	5	no	no	no	4	no	no	no
+tourism	325	indictrans2	Hindi sentence	Daman is connected to the state of Gujarat in the east and the Arabian Sea in the west.	5	no	no	no	4	no	no	no
+tourism	325	ministral-14b	Hindi sentence	Daman is connected to the state of Gujarat in the east and the Arabian Sea in the west.	5	no	no	no	4	no	no	no
+tourism	325	ministral-14b	USR chunks	Daman is connected to the state of Gujarat in the east and to the Arabian Sea in the west.	5	no	no	no	4	no	no	no
+tourism	328b	gemma3-4b	Hindi sentence	Connected by two bridges.	5	no	no	no	4	no	yes	no
+tourism	328b	gemma3-4b	USR chunks	Which is attached by two bridges.	5	no	no	no	5	no	no	no
+tourism	328b	google_translate	Hindi sentence	Which is connected by two bridges.	5	no	no	no	5	no	no	no
+tourism	328b	gpt-oss-120b	Hindi sentence	Which is connected by two bridges.	5	no	no	no	5	no	no	no
+tourism	328b	gpt-oss-120b	USR chunks	Which is attached by two bridges.	5	no	no	no	5	no	no	no
+tourism	328b	indictrans2	Hindi sentence	which is connected by two bridges.	5	no	no	no	5	no	no	no
+tourism	328b	ministral-14b	Hindi sentence	The island connected by two bridges.	3	yes	no	no	3	yes	no	no
+tourism	328b	ministral-14b	USR chunks	Which is attached by two bridges	5	no	no	no	5	no	no	no
+tourism	330	gemma3-4b	Hindi sentence	Daman is divided into two parts: thick dhaman and thin dhaman.	2	no	no	yes	2	no	no	yes
+tourism	330	gemma3-4b	USR chunks	Daman is divided into two parts, namely, Motta Daman and Nani Daman.	3	no	no	yes	5	no	no	no
+tourism	330	google_translate	Hindi sentence	Daman is divided into two parts Moti Daman and Nani Daman.	5	no	no	no	5	no	no	no
+tourism	330	gpt-oss-120b	Hindi sentence	Damping is divided into two parts: coarse damping and fine damping.	1	yes	yes	yes	1	no	yes	yes
+tourism	330	gpt-oss-120b	USR chunks	Daman is divided into two portions, Moti Daman and Nani Daman.	5	no	no	no	5	no	no	no
+tourism	330	indictrans2	Hindi sentence	Daman is divided into two parts, Moti Daman and Nani Daman.	5	no	no	no	5	no	no	no
+tourism	330	ministral-14b	Hindi sentence	The island of Damān is divided into two parts: **Greater Damān** and **Lesser Damān**.	4	yes	no	no	3	yes	no	yes
+tourism	330	ministral-14b	USR chunks	Daman is divided into two parts: Moti Daman and Nani Daman.	5	no	no	no	5	no	no	no
+tourism	331	gemma3-4b	Hindi sentence	The Damanganga River divides the two parts of the Deccan.	2	no	yes	yes	2	no	no	yes
+tourism	331	gemma3-4b	USR chunks	The Damanganga River divides the two parts of Daman.	5	no	no	no	5	no	no	no
+tourism	331	google_translate	Hindi sentence	The river that separates the two parts of Daman is Damanganga river.	5	no	no	no	5	no	no	no
+tourism	331	gpt-oss-120b	Hindi sentence	The river that separates the two parts of Daman is the Daman Ganga River.	5	no	no	no	5	no	no	no
+tourism	331	gpt-oss-120b	USR chunks	The river dividing two parts of Daman is the Damanganga River.	5	no	no	no	5	no	no	no
+tourism	331	indictrans2	Hindi sentence	The river that divides the two parts of Daman is the Damanganga River.	5	no	no	no	5	no	no	no
+tourism	331	ministral-14b	Hindi sentence	The **Damanganga River** is the river that divides the two parts of **Daman**.	5	no	no	no	5	no	no	no
+tourism	331	ministral-14b	USR chunks	The river dividing Daman into two parts is called the Daman Ganga.	5	no	no	no	5	no	no	no
+tourism	332a	gemma3-4b	Hindi sentence	Many old churches are located in the densely populated areas.	2	yes	yes	yes	2	yes	yes	yes
+tourism	332a	gemma3-4b	USR chunks	Several old churches are in Bedi Daman.	2	no	no	yes	3	no	no	yes
+tourism	332a	google_translate	Hindi sentence	There are many old churches in Moti Daman.	5	no	no	no	5	no	no	no
+tourism	332a	gpt-oss-120b	Hindi sentence	There are many old churches in Moti Daman.	5	no	no	no	5	no	no	no
+tourism	332a	gpt-oss-120b	USR chunks	Several old churches are in Moti Daman.	5	no	no	no	5	no	no	no
+tourism	332a	indictrans2	Hindi sentence	There are many old churches in Moti Daman.	5	no	no	no	5	no	no	no
+tourism	332a	ministral-14b	Hindi sentence	In the heart of the old city, there are several ancient churches.	2	yes	yes	yes	2	yes	yes	yes
+tourism	332a	ministral-14b	USR chunks	There are several old churches in Moti Mahal.	2	no	no	yes	3	no	no	yes
+tourism	332b	gemma3-4b	Hindi sentence	Which major churches are those of Jesus.	1	yes	yes	yes	2	no	yes	yes
+tourism	332b	gemma3-4b	USR chunks	and in which the main churches are Cathedral Bol Jesus.	2	no	no	yes	3	no	no	yes
+tourism	332b	google_translate	Hindi sentence	The main church of which is the Cathedral Bol Jesus.	3	no	no	yes	3	no	no	yes
+tourism	332b	gpt-oss-120b	Hindi sentence	In which the main church cathedral is called Jesus.	3	no	yes	yes	2	no	yes	yes
+tourism	332b	gpt-oss-120b	USR chunks	And in which the main churches are Cathedral Bol Jesus.	2	no	yes	yes	3	no	no	yes
+tourism	332b	indictrans2	Hindi sentence	The major churches are the Cathedral Bol Jesus.	2	no	yes	yes	3	no	yes	yes
+tourism	332b	ministral-14b	Hindi sentence	Among them, the prominent church is **Basilica of the Holy Blood**.	1	yes	yes	yes	2	no	no	yes
+tourism	332b	ministral-14b	USR chunks	and the main churches in which the Cathedral of the Holy Jesus is located	2	yes	yes	yes	2	yes	yes	yes
+tourism	334	gemma3-4b	Hindi sentence	Grandmother Daman main attraction is St. Jerome Fort.	2	no	yes	yes	2	no	no	yes
+tourism	334	gemma3-4b	USR chunks	The main attraction of Nani Daman is the Santa Maria Fort.	2	no	no	yes	3	no	no	yes
+tourism	334	google_translate	Hindi sentence	The main attraction of Nani Daman is the Fort of Saint Jerome.	5	no	no	no	5	no	no	no
+tourism	334	gpt-oss-120b	Hindi sentence	The main attraction of Nani Daman is the fort of Saint Jairam.	2	no	no	yes	3	no	no	yes
+tourism	334	gpt-oss-120b	USR chunks	The main attraction of Nani Daman is the fort of Santa Jairom.	3	no	no	yes	4	no	no	no
+tourism	334	indictrans2	Hindi sentence	The main attraction of Nani Daman is the Fort of Saint Jerome.	5	no	no	no	5	no	no	no
+tourism	334	ministral-14b	Hindi sentence	The primary attraction of Daman is the Fort of Saint Jerome.	4	no	yes	yes	4	no	yes	no
+tourism	334	ministral-14b	USR chunks	The main attraction of Nani Daman is the Santa Jerónima Fort.	2	no	no	yes	5	no	no	no
+tourism	353b	gemma3-4b	Hindi sentence	However, the suitable season for visiting here is from October to May.	5	no	no	no	5	no	no	no
+tourism	353b	gemma3-4b	USR chunks	But the suitable season for visiting here is from October to May.	5	no	no	no	5	no	no	no
+tourism	353b	google_translate	Hindi sentence	But the best season to visit here is from October to May.	4	no	no	no	5	no	no	no
+tourism	353b	gpt-oss-120b	Hindi sentence	However, the suitable season to come here is from October to May.	5	no	no	no	5	no	no	no
+tourism	353b	gpt-oss-120b	USR chunks	But the suitable season for coming here is from October to May.	5	no	no	no	5	no	no	no
+tourism	353b	indictrans2	Hindi sentence	But the best season to visit is from October to May.	4	no	no	no	4	no	no	no
+tourism	353b	ministral-14b	Hindi sentence	The best time to visit here is from **October to May**.	5	no	no	no	4	no	no	no
+tourism	353b	ministral-14b	USR chunks	But the suitable season to visit here is from October to May.	5	no	no	no	5	no	no	no
+tourism	361	gemma3-4b	Hindi sentence	Many flights are operated daily from Diu to Mumbai.	5	no	no	no	5	no	no	no
+tourism	361	gemma3-4b	USR chunks	Several flights from Dehradun are operated daily for Mumbai.	2	no	no	yes	2	no	no	yes
+tourism	361	google_translate	Hindi sentence	Several flights operate daily from Diu to Mumbai.	5	no	no	no	5	no	no	no
+tourism	361	gpt-oss-120b	Hindi sentence	Several flights to Mumbai are scheduled daily from Deew.	5	no	no	no	5	no	no	no
+tourism	361	gpt-oss-120b	USR chunks	Several flights from Div to Mumbai are operated daily.	3	no	no	yes	4	no	no	no
+tourism	361	indictrans2	Hindi sentence	There are several daily flights from Diu to Mumbai.	5	no	no	no	5	no	no	no
+tourism	361	ministral-14b	Hindi sentence	Daily, numerous flights operate from **Diu to Mumbai**.	5	no	no	no	5	no	no	no
+tourism	361	ministral-14b	USR chunks	Several flights are operated daily from Dehradun for Mumbai.	2	no	no	yes	2	no	no	yes
+tourism	363	gemma3-4b	Hindi sentence	Temple construction activities in the Mewar Udaipur region.	5	no	no	no	5	no	no	no
+tourism	363	gemma3-4b	USR chunks	Activities are carried out in building a temple in Mewar Udaipur region.	4	no	no	no	4	no	no	no
+tourism	363	google_translate	Hindi sentence	Temple-building activities in Mewar Udaipur region.	5	no	no	no	5	no	no	no
+tourism	363	gpt-oss-120b	Hindi sentence	Temple construction activities in the Mewar-Udaipur region.	5	no	no	no	5	no	no	no
+tourism	363	gpt-oss-120b	USR chunks	There are temple‑building activities in Mevada Udaipur Kshetra.	3	no	no	yes	4	yes	no	no
+tourism	363	indictrans2	Hindi sentence	Temple-building activities in Mewar Udaipur region.	5	no	no	no	5	no	no	no
+tourism	363	ministral-14b	Hindi sentence	The Mewar region in Udaipur is witnessing a surge in temple construction activities.	4	yes	no	no	3	yes	no	yes
+tourism	363	ministral-14b	USR chunks	The temple-building activities are taking place in Udaipur, Madhya Pradesh.	2	yes	yes	yes	2	yes	yes	yes
+tourism	368	gemma3-4b	Hindi sentence	Temples dedicated to Shiva and Surya are very rarely found in the Mewar Udaipur region.	5	no	no	no	5	no	no	no
+tourism	368	gemma3-4b	USR chunks	Temples dedicated to Shiva and Surya are rarely found in Mevada Udaipur Kshetra.	4	no	no	yes	4	no	no	no
+tourism	368	google_translate	Hindi sentence	In Mewar, Udaipur region, temples built for Shiva and Surya deities are found very rarely.	5	no	no	no	5	no	no	no
+tourism	368	gpt-oss-120b	Hindi sentence	In the Mewar-Udaipur region, temples dedicated to Shiva and the Sun god are extremely rare.	5	no	no	no	5	no	no	no
+tourism	368	gpt-oss-120b	USR chunks	Shiva and Surya gods are found very rarely in temples built in Mevada Udaipur Kshetra.	2	no	no	yes	2	no	yes	yes
+tourism	368	indictrans2	Hindi sentence	In the Mewar-Udaipur region, temples dedicated to Shiva and the Sun Gods are rare.	5	no	no	no	4	no	no	no
+tourism	368	ministral-14b	Hindi sentence	In the Mewar region of Udaipur, temples dedicated to the deities Shiva and Surya are remarkably rare.	5	no	no	no	5	no	no	no
+tourism	368	ministral-14b	USR chunks	Temples built in Udaipur District of Madhya Pradesh rarely feature both Shiva and Surya deities.	2	yes	yes	yes	2	yes	yes	yes
+tourism	372b	gemma3-4b	Hindi sentence	From the second to the seventh century CE, Vaishnava was popular in this region.	2	no	yes	yes	3	no	yes	yes
+tourism	372b	gemma3-4b	USR chunks	Vaishnava Dharma was popular in this region from the 2nd century BC to the 7th century AD.	5	no	no	no	5	no	no	no
+tourism	372b	google_translate	Hindi sentence	Vaishnava was popular in this region from the second century BC to the seventh century BC.	2	no	no	yes	2	no	no	yes
+tourism	372b	gpt-oss-120b	Hindi sentence	Vaishnava was popular in this region from the early second century CE to the seventh century.	2	no	no	yes	3	yes	yes	yes
+tourism	372b	gpt-oss-120b	USR chunks	Vaishnava Dharma was popular in this region from the 2nd century BC to the 7th century AD.	5	no	no	no	5	no	no	no
+tourism	372b	indictrans2	Hindi sentence	That Vaishnava was popular in the region from the 2nd century BC to the 7th century CE.	5	no	no	no	4	no	no	no
+tourism	372b	ministral-14b	Hindi sentence	From the 2nd century BC to the 7th century CE, the region was home to a flourishing tradition of **Vaishnava**, which remained widely popular.	5	no	no	no	4	yes	no	no
+tourism	372b	ministral-14b	USR chunks	Vaishnava was popular in this region from the 2nd century BC to the 7th century AD.	5	no	no	no	4	no	no	no
+tourism	379	gemma3-4b	Hindi sentence	The abundance of available stone also influenced architecture in the Mewar region.	5	no	no	no	5	no	no	no
+tourism	379	gemma3-4b	USR chunks	Also, the abundance of available stones in Mewar region has influenced building construction.	5	no	no	no	5	no	no	no
+tourism	379	google_translate	Hindi sentence	The abundance of available stones has also influenced the architectural construction in Mewar region.	5	no	no	no	5	no	no	no
+tourism	379	gpt-oss-120b	Hindi sentence	The abundance of available stones has also influenced construction in the Mewar region.	5	no	no	no	5	no	no	no
+tourism	379	gpt-oss-120b	USR chunks	The abundance of available stones in Mevada Kshetra has also influenced building construction.	5	no	no	no	4	no	no	no
+tourism	379	indictrans2	Hindi sentence	The abundance of available stones has also influenced architecture in the Mewar region.	5	no	no	no	5	no	no	no
+tourism	379	ministral-14b	Hindi sentence	The abundance of available stones has also significantly influenced architectural construction in the Mewar region.	5	yes	no	no	4	yes	no	no
+tourism	379	ministral-14b	USR chunks	The abundance of available stones in Madhya Pradesh has greatly influenced building construction.	2	yes	yes	yes	2	yes	yes	yes
+tourism	380	gemma3-4b	Hindi sentence	The discussion is being held about some of the most prominent temples of Mewar.	5	no	no	no	5	no	no	no
+tourism	380	gemma3-4b	USR chunks	The discussion of some main temples of Mevada is being done in this way.	5	no	no	no	4	no	no	no
+tourism	380	google_translate	Hindi sentence	Some major temples of Mewar are being discussed as follows.	5	no	no	no	5	no	no	no
+tourism	380	gpt-oss-120b	Hindi sentence	The discussion of some major temples in Mewar is being presented as follows.	5	no	no	no	5	no	no	no
+tourism	380	gpt-oss-120b	USR chunks	The discussion of some main temples of Mevada is being done in this way.	5	no	no	no	4	no	no	no
+tourism	380	indictrans2	Hindi sentence	Some of the major temples of Mewar are being discussed as follows.	5	no	no	no	5	no	no	no
+tourism	380	ministral-14b	Hindi sentence	The discussion revolves around some of the prominent temples of Mewar.	5	no	no	no	4	no	no	no
+tourism	380	ministral-14b	USR chunks	The discussion of some main temples of Madhya Pradesh is being conducted in this way.	2	yes	no	yes	2	no	no	yes
+tourism	387	gemma3-4b	Hindi sentence	On either side of the threshold, the goddesses Ganga and Yamuna, riding on their vehicles, are depicted.	5	no	no	no	4	no	no	no
+tourism	387	gemma3-4b	USR chunks	The Ganga and Yamuna river goddesses have been carved on thresholds on two sides.	4	no	yes	no	3	no	yes	no
+tourism	387	google_translate	Hindi sentence	On both sides of the door frame, goddesses of river Ganga and Yamuna are depicted riding on their vehicles.	5	no	no	no	5	no	no	no
+tourism	387	gpt-oss-120b	Hindi sentence	On the doorway, on both sides, the river goddesses Ganga and Yamuna are depicted on their vehicles with the Arudh inscription.	5	no	no	no	2	yes	yes	yes
+tourism	387	gpt-oss-120b	USR chunks	Ganga and Yamuna river goddesses seated in their carriers have been carved on the threshold on two sides.	5	no	no	no	4	no	no	no
+tourism	387	indictrans2	Hindi sentence	On either side of the chowk, the goddesses of the Ganges and Yamuna rivers are inscribed on their vehicles.	3	no	no	yes	2	no	yes	yes
+tourism	387	ministral-14b	Hindi sentence	The archway is adorned with embossed depictions of the goddesses Ganga and Yamuna, each seated on their respective vehicles.	5	no	no	no	4	no	no	no
+tourism	387	ministral-14b	USR chunks	The goddesses of the Ganges and Yamuna have been carved seated on their carriers on either side of the threshold.	5	no	no	no	4	no	no	no
+tourism	400	gemma3-4b	Hindi sentence	Due to being restored by Maharana Kumbha, it began to be known by names such as Kumbhaswami and Kumbhashyam.	5	no	no	no	5	no	no	no
+tourism	400	gemma3-4b	USR chunks	It began to be known because of restoring Maharana Kumbha by names like Kumbhaswami and Kumbhashyam.	2	no	yes	yes	2	no	no	yes
+tourism	400	google_translate	Hindi sentence	Due to renovation by Maharana Kumbha, it came to be known by names like Kumbhaswami and Kumbhashyam.	5	no	no	no	5	no	no	no
+tourism	400	gpt-oss-120b	Hindi sentence	Due to the restoration carried out by Maharana Kumbha, it began to be known by names such as Kumbhaswami and Kumbhashyam.	5	no	no	no	5	no	no	no
+tourism	400	gpt-oss-120b	USR chunks	Because of restoring Maharana Kumbha, it began to be known by names such as Kumbhaswami and Kumbhashyam.	3	no	no	yes	2	no	no	yes
+tourism	400	indictrans2	Hindi sentence	Renovated by Maharana Kumbha, it came to be known by names such as Kumbhaswami and Kumbhashyam.	5	no	no	no	5	no	no	no
+tourism	400	ministral-14b	Hindi sentence	Due to the restoration efforts undertaken by Maharana Kumbha, this place came to be known by names like **Kumbha Swami** and **Kumbha Shyam**.	5	no	no	no	5	no	no	no
+tourism	400	ministral-14b	USR chunks	It began to be known by names like Kumbhaswami and Kumbhashyam because of the restoration of Maharana Kumbha.	5	no	no	no	5	no	no	no
+tourism	416	gemma3-4b	Hindi sentence	The three branches of the Badr chariot are Patravalli, Nagapash, and Roop.	5	no	no	no	3	no	no	yes
+tourism	416	gemma3-4b	USR chunks	Three branches of Rathikas of Bhadra—Patravalli, Nagapash, and Rup—are present.	5	no	no	no	4	no	no	no
+tourism	416	google_translate	Hindi sentence	Bhadra's chariots have three branches - Patravalli, Nagapash and Rupa.	5	no	no	no	2	no	no	yes
+tourism	416	gpt-oss-120b	Hindi sentence	Bhadra's charioteers have three branches—Patravalli, Nagpash, and Rup.	5	no	no	no	2	no	no	yes
+tourism	416	gpt-oss-120b	USR chunks	The three branches of rathikas of Bhadra are Patravalli, Nagapash and Rup.	5	no	no	no	5	no	no	no
+tourism	416	indictrans2	Hindi sentence	The rathikas of Bhadra have three branches - Patravalli, Nagapasha, and Rupa.	5	no	no	no	5	no	no	no
+tourism	416	ministral-14b	Hindi sentence	The sacred **Bhadrapada** (or **Bhadra**) nakshatra has three branches—**Patravalli**, **Nagapasha**, and **Rupa**.	2	yes	yes	yes	2	yes	yes	yes
+tourism	416	ministral-14b	USR chunks	The three branches of the Bhadra Rathikas are Patravalli, Nagapashi, and Rup.	5	no	no	no	5	no	no	no
+tourism	423	gemma3-4b	Hindi sentence	According to some scholars, such as Shri Dhaky, the Samadhi Temple was built by Chalukya Kumarapala, and is Kumaravihara.	5	no	no	no	4	no	no	no
+tourism	423	gemma3-4b	USR chunks	Samadhishwar Temple was built by Kumarapala of Chalukya in Kumar Vihar, as some scholars say.	2	no	yes	yes	3	no	yes	yes
+tourism	423	google_translate	Hindi sentence	According to some scholars, such as Shri Dhakai, the Samadhishwar temple is a Kumar Vihar built by Chalukya Kumarapala.	4	no	no	yes	5	no	no	no
+tourism	423	gpt-oss-120b	Hindi sentence	According to some scholars, such as Mr. Dhaky, the Samadhishwar Temple is the Kumar Vihar constructed by the Chalukya king Kumarapala.	5	yes	no	no	5	no	no	no
+tourism	423	gpt-oss-120b	USR chunks	Samadhishwar Temple, according to Shri Dhaky and some scholars, was built by Chalukya Kumarapala at Kumar Vihar.	2	yes	no	yes	3	no	no	yes
+tourism	423	indictrans2	Hindi sentence	According to some scholars, such as Shri Dhaky, the Samadhishwar temple is the Kumaravihara built by the Chalukya Kumarapala.	5	no	no	no	5	no	no	no
+tourism	423	ministral-14b	Hindi sentence	According to some scholars, such as Shri Dhaky, the Samadhishwar Temple is believed to be the **Kumar Vihar**, constructed by the Chalukya ruler Kumarapala.	5	no	no	no	4	yes	no	no
+tourism	423	ministral-14b	USR chunks	The Samadhishwar Temple is believed by some scholars, including Shri Dhaky, to have been built by the Chalukya ruler Kumarapala at Kumar Vihar.	3	no	no	yes	3	no	no	yes
+tourism	425	gemma3-4b	Hindi sentence	Evidence of Kumarapala ascetic beliefs comes primarily from his association with the Yaksha cult.	1	yes	yes	yes	1	yes	yes	yes
+tourism	425	gemma3-4b	USR chunks	Evidence of his Shiva worship is found in the Kumarapala inscription.	4	no	yes	no	4	no	no	no
+tourism	425	google_translate	Hindi sentence	There is evidence in Kumarapala Prashasti that he was a worshiper of Shiva.	4	no	yes	no	4	no	no	no
+tourism	425	gpt-oss-120b	Hindi sentence	Kumarapala praise provides the sole proof that he is a Shaivite devotee.	5	no	no	no	3	no	yes	yes
+tourism	425	gpt-oss-120b	USR chunks	Only evidence of his being a Shiva worshipper is found in the Prashasti of Kumarapala.	5	no	no	no	5	no	no	no
+tourism	425	indictrans2	Hindi sentence	Kumarapala wealth only proves that he was a Shaivite worshipper.	2	no	no	yes	2	no	yes	yes
+tourism	425	ministral-14b	Hindi sentence	The praise of Kumarapala provides evidence of his devotion as a Shiva worshipper.	5	no	no	no	3	no	yes	yes
+tourism	425	ministral-14b	USR chunks	Evidence of Kumarapala Shaivite worship is found only in the Prashasti inscription.	5	no	no	no	3	no	no	yes
+tourism	432	gemma3-4b	Hindi sentence	Mahesh Murti, also known as Vamadeva, appears to be from the 15th century or later in terms of style.	5	no	no	no	5	no	no	no
+tourism	432	gemma3-4b	USR chunks	Mahesh Murti and Vamadeva seem to be from the style of the later than 15th century AD.	4	yes	no	yes	2	yes	yes	yes
+tourism	432	google_translate	Hindi sentence	Mahesh Murti, i.e. Vamadeva, appears to be from the 15th century onwards in terms of style.	4	no	no	no	5	no	no	no
+tourism	432	gpt-oss-120b	Hindi sentence	The Mahesh statue, also known as Vamadeva, appears to be post‑15th‑century in style.	5	no	no	no	5	no	no	no
+tourism	432	gpt-oss-120b	USR chunks	Mahesh Murti, Vamadeva seems, from a stylistic viewpoint, to be later than the 15th century AD.	5	no	no	no	4	yes	no	no
+tourism	432	indictrans2	Hindi sentence	Mahesh Murti, meaning Vamadeva, appears stylistically to date from the later 15th century.	3	no	no	yes	3	no	no	yes
+tourism	432	ministral-14b	Hindi sentence	Mahesh Murti, also known as Vamadeva, appears to belong stylistically to the period after the 15th century.	5	no	no	no	5	no	no	no
+tourism	432	ministral-14b	USR chunks	Mahesh Murti and Vamadeva appear to belong to a style later than the 15th century AD.	4	yes	no	yes	3	yes	yes	yes
+tourism	43a	gemma3-4b	Hindi sentence	They got caught up in that thought.	5	no	no	no	5	no	no	no
+tourism	43a	gemma3-4b	USR chunks	They fell in that thinking.	4	no	no	no	4	no	no	no
+tourism	43a	google_translate	Hindi sentence	they got into this thinking	5	no	no	no	4	no	no	no
+tourism	43a	gpt-oss-120b	Hindi sentence	They fell into that line of thinking.	4	no	no	no	5	no	no	no
+tourism	43a	gpt-oss-120b	USR chunks	They fell in this thinking.	4	no	no	no	4	no	no	no
+tourism	43a	indictrans2	Hindi sentence	They came up with this idea.	2	no	yes	yes	3	no	no	yes
+tourism	43a	ministral-14b	Hindi sentence	They got trapped in that mindset.	5	no	no	no	4	no	no	no
+tourism	43a	ministral-14b	USR chunks	They fell into this way of thinking.	5	no	no	no	5	no	no	no
+tourism	446	gemma3-4b	Hindi sentence	An inscription from 953 CE (Samvat 1010) mentions a Vishnu temple.	4	no	yes	no	4	no	yes	no
+tourism	446	gemma3-4b	USR chunks	The mention of a Vishnu Temple is found in a record from Ahada dating back to 953 AD.	3	no	yes	yes	3	no	yes	no
+tourism	446	google_translate	Hindi sentence	Received from Ahar in 953 AD. An inscription of (Samvat 1010) mentions a temple of Vishnu.	5	no	no	no	3	no	no	yes
+tourism	446	gpt-oss-120b	Hindi sentence	An inscription dated 953 AD (Saka 1010) obtained from Ahar mentions a Vishnu temple.	2	no	no	yes	3	no	no	yes
+tourism	446	gpt-oss-120b	USR chunks	A mention of a Vishnu temple is found in a record from Ahada dated 953 AD (Samvat 1010).	3	no	no	yes	5	no	no	no
+tourism	446	indictrans2	Hindi sentence	An inscription from Ahar dated 953 CE (Samvat 1010) mentions a Vishnu temple.	5	no	no	no	5	no	no	no
+tourism	446	ministral-14b	Hindi sentence	An inscription from Ahar (953 CE, Vikram Samvat 1010) mentions a temple dedicated to Vishnu.	5	no	no	no	5	no	no	no
+tourism	446	ministral-14b	USR chunks	A mention of a Vishnu Temple is found in a record from Ahada dating to 953 AD (Samvat 1010).	3	no	no	yes	4	no	no	no
+tourism	450a	gemma3-4b	Hindi sentence	Another temple was dedicated to the worship of Vishnu in the form of Lakshminarayan.	5	no	no	no	5	no	no	no
+tourism	450a	gemma3-4b	USR chunks	The form of Lakshminarayan of Vishnu was used to be worshipped in another temple.	5	no	no	no	5	no	no	no
+tourism	450a	google_translate	Hindi sentence	In another temple, Lakshminarayan form of Vishnu was worshipped.	4	no	no	no	4	no	no	no
+tourism	450a	gpt-oss-120b	Hindi sentence	In another temple, there was worship of Vishnu in his Lakshminarayan form.	5	no	no	no	5	no	no	no
+tourism	450a	gpt-oss-120b	USR chunks	The form of Vishnu Lakshminarayan in another temple used to be worshipped.	5	no	no	no	5	no	no	no
+tourism	450a	indictrans2	Hindi sentence	In another temple, the Lakshminarayan form of Vishnu was worshipped.	5	no	no	no	5	no	no	no
+tourism	450a	ministral-14b	Hindi sentence	In another temple, the divine form of Lord Vishnu as Lakshminarayan was worshipped.	5	no	no	no	5	no	no	no
+tourism	450a	ministral-14b	USR chunks	The form of Lakshminarayan, another manifestation of Vishnu, used to be worshipped in another temple.	5	no	no	no	4	yes	no	no
+tourism	45a	gemma3-4b	Hindi sentence	If you perform a puja, yajna, and take a dip in the Patid Pawani Ganga at Shiv Bhalbhapur, a place established by Lord Parashuram in the Khandavi Forest, all your rituals will be completed.	4	no	yes	no	4	no	no	no
+tourism	45a	gemma3-4b	USR chunks	All sanskars will be completed by doing worship of Mukteshwar Mahadev, Shiv Ballabhpur.	2	no	yes	no	2	no	yes	no
+tourism	45a	google_translate	Hindi sentence	All rituals will be completed by worshiping Mukteshwar Mahadev at a place called Shiv Ballabhpur established by Lord Parashuram in Khandavi forest and taking bath in the holy Ganga.	4	no	yes	no	3	no	yes	no
+tourism	45a	gpt-oss-120b	Hindi sentence	By worshiping Lord Mukteshwar Mahadev at the place called Shiv Ballabhpur, established by Lord Parashuram in the Khandavi forest, and taking a bath in the fallen, pure Ganga, all rites will be completed.	3	no	yes	no	3	no	yes	yes
+tourism	45a	gpt-oss-120b	USR chunks	All the sanskars established in Khandavi Van, Lord Parashuram, Shiv Ballabhpur, by worship of Mukteshwar Mahadev, performing yajna and taking a purifying bath in the fallen Ganga, will be completed.	3	no	no	yes	2	no	no	yes
+tourism	45a	indictrans2	Hindi sentence	All the rituals will be completed by performing the puja yajna of Mukteshwar Mahadev and bathing in the fallen Pawni Ganga at a place called Shiv Ballabhpur established by Lord Parashuram in Khandavi forest.	3	no	no	yes	3	no	no	yes
+tourism	45a	ministral-14b	Hindi sentence	The sacred rituals of worshipping Mukteshwar Mahadev, performing yajñas at the revered site of **Shiv Ballabhpur**—established by Lord Parashuram in the Khandavi forest—along with a purifying bath in the sin-absolving Ganges, will fulfill all sacred rites and sanctify one’s soul.	5	yes	no	no	4	yes	no	no
+tourism	45a	ministral-14b	USR chunks	All the sanskar rituals at the established place in Khandavi Forest, dedicated to Lord Parashuram and Shiv Ballabhpur, will be completed through worship of Mukteshwar Mahadev, performing yajna, and bathing in the sin-purifying waters of the fallen Ganga.	4	yes	no	no	2	no	no	yes
+tourism	464	gemma3-4b	Hindi sentence	The pillars on either side of the entrance are often worn down.	3	yes	no	yes	2	no	yes	yes
+tourism	464	gemma3-4b	USR chunks	Also two pillars of the entrance gate are almost extinct.	5	no	no	no	4	no	no	no
+tourism	464	google_translate	Hindi sentence	Both the pillars of the entrance gate are also almost finished.	5	no	no	no	4	no	no	no
+tourism	464	gpt-oss-120b	Hindi sentence	Both pillars of the entrance gate are also almost finished.	4	no	no	no	3	no	no	yes
+tourism	464	gpt-oss-120b	USR chunks	Also, the two entrance gate pillars are almost extinct.	5	no	no	no	4	no	no	no
+tourism	464	indictrans2	Hindi sentence	Both columns of the entrance are also often finished.	3	no	no	yes	2	no	no	yes
+tourism	464	ministral-14b	Hindi sentence	The two pillars at the entrance gate are almost completely worn out.	5	no	no	no	4	no	no	no
+tourism	464	ministral-14b	USR chunks	The two entrance gate pillars are almost extinct.	5	no	no	no	3	no	no	yes
+tourism	466	gemma3-4b	Hindi sentence	The inscription on the plaque remains intact.	1	yes	yes	yes	2	yes	yes	yes
+tourism	466	gemma3-4b	USR chunks	The carved meaning of Pithika is still safe.	4	no	no	no	2	no	yes	yes
+tourism	466	google_translate	Hindi sentence	The engraved meaning of the pedestal is still preserved.	4	no	no	no	2	no	no	yes
+tourism	466	gpt-oss-120b	Hindi sentence	The engraved meaning of the tablet remains intact.	3	no	no	yes	2	no	yes	yes
+tourism	466	gpt-oss-120b	USR chunks	The carved meaning of Pithika is still safe.	4	no	no	no	2	no	yes	yes
+tourism	466	indictrans2	Hindi sentence	The inscribed meaning of the pedestal is still preserved.	4	no	no	no	3	no	no	yes
+tourism	466	ministral-14b	Hindi sentence	The engravings on the pedestal still retain their original significance.	5	no	no	no	2	yes	yes	yes
+tourism	466	ministral-14b	USR chunks	The carved meaning of Pithika remains safe.	4	no	no	no	2	no	yes	yes
+tourism	467	gemma3-4b	Hindi sentence	Nagda, located 27 km from Udaipur, was once the ancient capital of the Nagda Hill rulers.	2	yes	no	yes	3	no	no	yes
+tourism	467	gemma3-4b	USR chunks	Nagda, an ancient capital of the Guhila rulers, has remained 27 kilometres away from Udaipur.	4	no	no	no	4	no	no	yes
+tourism	467	google_translate	Hindi sentence	27 km from Udaipur. m. Nagda located far away had been the ancient capital of Guhila rulers.	5	no	no	no	3	yes	no	yes
+tourism	467	gpt-oss-120b	Hindi sentence	Nagda, located 27 km from Udaipur, was the ancient capital of the Nagda Guhila rulers.	4	yes	no	no	4	yes	no	no
+tourism	467	gpt-oss-120b	USR chunks	Nagda, situated 27 kilometres away from Udaipur, has remained the ancient capital of the Guhila rulers.	5	no	no	no	5	no	no	no
+tourism	467	indictrans2	Hindi sentence	Nagda, 27 km from Udaipur, has been the ancient capital of the Guhila rulers.	5	no	no	no	5	no	no	no
+tourism	467	ministral-14b	Hindi sentence	Nagda, located 27 km from Udaipur, was once the ancient capital of the Guhila (Gahlot) rulers.	5	yes	no	no	5	no	no	no
+tourism	467	ministral-14b	USR chunks	Nagda, the ancient capital of the Guhila rulers, is situated 27 kilometres away from Udaipur.	5	no	no	no	5	no	no	no
+tourism	476b	gemma3-4b	Hindi sentence	And this is the most ancient.	5	no	no	no	5	no	no	no
+tourism	476b	gemma3-4b	USR chunks	and this is the most ancient	5	no	no	no	5	no	no	no
+tourism	476b	google_translate	Hindi sentence	And it is the most ancient.	5	no	no	no	5	no	no	no
+tourism	476b	gpt-oss-120b	Hindi sentence	And this is the most ancient.	5	no	no	no	5	no	no	no
+tourism	476b	gpt-oss-120b	USR chunks	And this is most ancient.	5	no	no	no	4	no	no	no
+tourism	476b	indictrans2	Hindi sentence	And this is the most ancient.	5	no	no	no	5	no	no	no
+tourism	476b	ministral-14b	Hindi sentence	This is the most ancient of all.	5	no	no	no	4	no	no	no
+tourism	476b	ministral-14b	USR chunks	and this is the most ancient one itself	5	yes	no	no	5	no	no	no
+tourism	482	gemma3-4b	Hindi sentence	Malayalam is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	gemma3-4b	USR chunks	Malayalam language is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	google_translate	Hindi sentence	Malayalam language is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	gpt-oss-120b	Hindi sentence	Malayalam is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	gpt-oss-120b	USR chunks	Malayalam is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	indictrans2	Hindi sentence	Malayalam language is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	482	ministral-14b	Hindi sentence	In Kerala, the Malayalam language is spoken.	5	no	no	no	5	no	no	no
+tourism	482	ministral-14b	USR chunks	Malayalam is spoken in Kerala.	5	no	no	no	5	no	no	no
+tourism	483	gemma3-4b	Hindi sentence	Kerala holds a prominent position among the four southern India states, recognized for its unique culture and language characteristics.	5	no	no	no	5	no	no	no
+tourism	483	gemma3-4b	USR chunks	Kerala is an important place in southern India because of its culture and language.	3	yes	yes	yes	2	no	yes	yes
+tourism	483	google_translate	Hindi sentence	Kerala holds a prominent place among the four states located in the south of India, known for its culture and language uniqueness.	5	no	no	no	5	no	no	no
+tourism	483	gpt-oss-120b	Hindi sentence	Kerala holds a prominent position among the four southern India states recognized for their distinct culture and language.	5	no	no	no	5	no	no	no
+tourism	483	gpt-oss-120b	USR chunks	Kerala, among the four states recognized for its cultural and linguistic speciality and situated in the south of India, is an important place.	5	no	no	no	4	no	no	no
+tourism	483	indictrans2	Hindi sentence	Kerala occupies a prominent position among the four states located in the south of India, recognized for their culture and language features.	5	no	no	no	5	no	no	no
+tourism	483	ministral-14b	Hindi sentence	Kerala holds a prominent position among the four southern states of India, renowned for their unique cultural and linguistic identities.	5	no	no	no	5	no	no	no
+tourism	483	ministral-14b	USR chunks	Kerala, one of the four states in southern India recognized for its unique culture and language, occupies an important place.	5	no	no	no	5	no	no	no
+tourism	54	gemma3-4b	Hindi sentence	The next day at dawn, everyone performed a full moon bathing (purna-maasi) and prayers and rituals, along with storytelling.	4	no	yes	no	3	no	yes	yes
+tourism	54	gemma3-4b	USR chunks	All next day, morning Purnima, having bathed in the Ganga, offered worship and prayer.	4	no	yes	no	2	no	yes	yes
+tourism	54	google_translate	Hindi sentence	The next morning, on the full moon day, everyone took bath in the Ganga and did worship, stories etc.	5	no	no	no	4	no	no	no
+tourism	54	gpt-oss-120b	Hindi sentence	The next morning, on the full moon, everyone took a dip in the Ganges and performed worship, rituals, and recited stories.	5	no	no	no	4	no	no	no
+tourism	54	gpt-oss-120b	USR chunks	All offered worship, prayer and religious stories the next morning of Purnima after having bathed in the Ganga.	5	no	no	no	4	no	no	no
+tourism	54	indictrans2	Hindi sentence	The next morning, on Purnima, everyone took a bath in the Ganges and performed puja, katha, etc.	5	no	no	no	5	no	no	no
+tourism	54	ministral-14b	Hindi sentence	The following morning, on the day of the full moon, everyone performed rituals like bathing in the Ganges, worship, and listening to religious narratives.	5	no	no	no	4	no	no	no
+tourism	54	ministral-14b	USR chunks	The next morning on Purnima, after bathing in the Ganges, everyone offers worship, prayers, and religious stories.	5	no	no	no	3	no	yes	yes
+tourism	59b	gemma3-4b	Hindi sentence	The Badrinath temple is only opened during the aarti time.	5	no	no	no	5	no	no	no
+tourism	59b	gemma3-4b	USR chunks	The Badrinath Temple is opened only at the time of prayer.	4	no	no	no	4	no	no	no
+tourism	59b	google_translate	Hindi sentence	That Badrinath temple is opened only at the time of Aarti.	5	no	no	no	5	no	no	no
+tourism	59b	gpt-oss-120b	Hindi sentence	The Badrinath temple is opened only during the aarti.	5	no	no	no	5	no	no	no
+tourism	59b	gpt-oss-120b	USR chunks	Badrinath Temple is opened only at prayer time.	5	no	no	no	4	no	no	no
+tourism	59b	indictrans2	Hindi sentence	That the Badrinath temple is opened only at the time of Aarti.	5	no	no	no	5	no	no	no
+tourism	59b	ministral-14b	Hindi sentence	The Badrinath Temple is opened only during the time of **aarti**.	5	no	no	no	5	no	no	no
+tourism	59b	ministral-14b	USR chunks	The Badrinath Temple is opened only during prayer times.	4	no	no	no	3	no	no	yes
+tourism	649	gemma3-4b	Hindi sentence	The auction center in Vandanmedu is always crowded with traders from around the world.	5	no	no	no	5	no	no	no
+tourism	649	gemma3-4b	USR chunks	The crowd of traders from around the world remains in the Vandanmedu auction centre.	5	no	no	no	5	no	no	no
+tourism	649	google_translate	Hindi sentence	The auction center of Vandanmedu is crowded with traders from all over the world.	5	no	no	no	5	no	no	no
+tourism	649	gpt-oss-120b	Hindi sentence	The auction house of Vandanmedu is always crowded with traders from around the world.	5	no	no	no	5	no	no	no
+tourism	649	gpt-oss-120b	USR chunks	The crowd of traders from around the world remains in the auction centre of Vandanmedu.	5	no	no	no	5	no	no	no
+tourism	649	indictrans2	Hindi sentence	The auction centre at Vandanmedu is frequented by traders from all over the world.	5	no	no	no	5	no	no	no
+tourism	649	ministral-14b	Hindi sentence	At Vandanmedu auction center, traders from around the world flock in droves.	5	no	no	no	5	no	no	no
+tourism	649	ministral-14b	USR chunks	The global crowd of traders remains at the Vandanmedu auction centre.	5	no	no	no	4	no	no	no
+tourism	651	gemma3-4b	Hindi sentence	Thattekkad Edakkara district's Devikulam taluk falls under it.	1	yes	yes	yes	2	no	no	yes
+tourism	651	gemma3-4b	USR chunks	Thattekkad comes under Devikulam Taluk of Idukki District.	5	no	no	no	5	no	no	no
+tourism	651	google_translate	Hindi sentence	Thattekkad comes under Devikulam tehsil of Idukki district.	5	no	no	no	5	no	no	no
+tourism	651	gpt-oss-120b	Hindi sentence	Thattekkad falls under the Devikulam tehsil of Idukki district.	5	no	no	no	5	no	no	no
+tourism	651	gpt-oss-120b	USR chunks	Thattekkad comes under Devikulam Tahsil of Idukki district.	5	no	no	no	5	no	no	no
+tourism	651	indictrans2	Hindi sentence	Thattekkad comes under Devikulam tehsil of Idukki district.	5	no	no	no	5	no	no	no
+tourism	651	ministral-14b	Hindi sentence	Tattakadu falls under the Devikulam taluk in Idukki district.	5	no	no	no	5	no	no	no
+tourism	651	ministral-14b	USR chunks	Thattekkad is under Devikulam Taluk in Idukki District.	5	no	no	no	5	no	no	no
+tourism	662	gemma3-4b	Hindi sentence	Periyar and Cheruthunnippush Hills are evergreen forests in this region.	2	no	no	yes	3	no	no	yes
+tourism	662	gemma3-4b	USR chunks	Periyar, Cerutonippusha and evergreen forest area is in this area.	2	no	yes	yes	2	no	yes	yes
+tourism	662	google_translate	Hindi sentence	Periyar and Cherutonippusha forest areas are evergreen forests in this region.	5	no	no	no	5	no	no	no
+tourism	662	gpt-oss-120b	Hindi sentence	The Periyar and Cheruthoni forest areas are evergreen forests in this region.	5	no	no	no	5	no	no	no
+tourism	662	gpt-oss-120b	USR chunks	Periyar, Cerutonippusha and the evergreen forest area are in this area.	2	yes	yes	yes	2	no	yes	yes
+tourism	662	indictrans2	Hindi sentence	Periyar and Cheruthoni forests are the evergreen forests in this region.	5	no	no	no	5	no	no	no
+tourism	662	ministral-14b	Hindi sentence	The Periyar and Cheruthoni Wildlife Sanctuaries are evergreen forests in this region.	4	no	no	yes	4	no	no	no
+tourism	662	ministral-14b	USR chunks	There is a Periyar, Cheruthoni River, and evergreen forest area in this region.	2	yes	yes	yes	2	yes	yes	yes
+tourism	666	gemma3-4b	Hindi sentence	Boat trips are also arranged from Periyar.	5	no	no	no	5	no	no	no
+tourism	666	gemma3-4b	USR chunks	Also, boat travel facility is available from Kochi.	1	no	yes	yes	2	yes	no	yes
+tourism	666	google_translate	Hindi sentence	There is also arrangement for boat trip from Periyar.	5	no	no	no	5	no	no	no
+tourism	666	gpt-oss-120b	Hindi sentence	There is also a boat service arranged from Periyar.	5	no	no	no	5	no	no	no
+tourism	666	gpt-oss-120b	USR chunks	There is also a boat travel facility from Periyar.	5	no	no	no	5	no	no	no
+tourism	666	indictrans2	Hindi sentence	Boat trips are also arranged from Periyar.	5	no	no	no	5	no	no	no
+tourism	666	ministral-14b	Hindi sentence	The boat ride from Periyar is also arranged.	4	no	no	no	5	no	no	no
+tourism	666	ministral-14b	USR chunks	Boat travel is also available from Periyar.	5	no	no	no	5	no	no	no
+tourism	671	gemma3-4b	Hindi sentence	Vandiyapatnam is the center for hill fruits, tubers, and roots, etc.	2	no	yes	yes	3	no	yes	yes
+tourism	671	gemma3-4b	USR chunks	Vandiperiyar is the centre of hill fruits, flowers, and edible roots.	4	no	yes	no	3	yes	yes	yes
+tourism	671	google_translate	Hindi sentence	Vandiperiyar hill is the center of fruits, flowers, tubers, roots, etc.	5	no	no	no	5	no	no	no
+tourism	671	gpt-oss-120b	Hindi sentence	Vandiperiyar is the hub of hill fruits, flowers, tubers, roots, and the like.	5	no	no	no	5	no	no	no
+tourism	671	gpt-oss-120b	USR chunks	Vandiperiyar is the centre of hill fruits, flowers, edible roots, etc.	5	no	no	no	4	no	no	no
+tourism	671	indictrans2	Hindi sentence	Vandiperiyar is a center of hill fruits, flowers, tubers, etc.	4	no	yes	no	4	no	no	no
+tourism	671	ministral-14b	Hindi sentence	Vandiperiyar Hill is a hub for a variety of fruits, flowers, tubers, and other edible plants.	5	no	no	no	4	yes	no	no
+tourism	671	ministral-14b	USR chunks	Vandiperiyar is the centre for hill fruits, flowers, edible roots, and other produce.	4	yes	no	no	4	no	no	no
+tourism	672	gemma3-4b	Hindi sentence	Prasanth is a serene center for recreation, characterized by beautiful surroundings and a gentle breeze.	2	no	no	yes	2	no	yes	yes
+tourism	672	gemma3-4b	USR chunks	Ramakkalmedu is a tourist centre having a calm and beautiful atmosphere and slow wind.	5	no	no	no	4	no	no	no
+tourism	672	google_translate	Hindi sentence	Ramakkalmedu is a tourist center with beautiful environment and gentle breeze.	4	no	yes	no	4	no	no	no
+tourism	672	gpt-oss-120b	Hindi sentence	Ramakkalmedu is a tourist destination with a tranquil, beautiful environment and gentle breezes.	5	no	no	no	5	no	no	no
+tourism	672	gpt-oss-120b	USR chunks	Ramakkalmedu is a tourist centre with a calm, beautiful atmosphere and gentle breezes.	5	no	no	no	5	no	no	no
+tourism	672	indictrans2	Hindi sentence	Ramakkalmedu is a tourist destination with a tranquil atmosphere and a mild breeze.	5	no	no	no	4	no	no	no
+tourism	672	ministral-14b	Hindi sentence	Ramakkalmedu is a serene and picturesque spot, blessed with a calm ambiance and a gentle breeze.	5	no	no	no	5	no	no	no
+tourism	672	ministral-14b	USR chunks	Ramakkalmedu is a tourist centre with a calm and beautiful atmosphere and gentle breezes.	5	no	no	no	5	no	no	no
+tourism	679	gemma3-4b	Hindi sentence	The Chyadragiri Ayurveda Centre also provides wellness treatments, also known as health-promoting therapies, in addition to the treatment of various diseases.	3	no	no	yes	4	no	no	yes
+tourism	679	gemma3-4b	USR chunks	Welfare treatment, health improvement treatment, and treatment of different diseases have been managed at Sahyadri Ayurveda Kendra.	3	yes	no	no	3	no	yes	yes
+tourism	679	google_translate	Hindi sentence	Apart from the treatment of various diseases, arrangements have also been made for happiness therapy i.e. health enhancing therapy at Sahyadri Ayurveda Centre.	4	no	no	yes	4	no	no	no
+tourism	679	gpt-oss-120b	Hindi sentence	In addition to treating various diseases, the Sahyadri Ayurveda Centre also provides wellness therapy, i.e., health‑enhancing treatments.	5	no	no	no	5	no	no	no
+tourism	679	gpt-oss-120b	USR chunks	Welfare treatment, also health improvement treatment besides treatment of different diseases, have been managed at Sahyadri Ayurveda Kendra.	3	no	no	no	3	no	no	yes
+tourism	679	indictrans2	Hindi sentence	Apart from the treatment of various diseases, the Sahyadri Ayurveda Centre has also arranged for Sukh therapy i.e. health enhancement therapy.	5	no	no	no	5	no	no	no
+tourism	679	ministral-14b	Hindi sentence	The Sahyadri Ayurveda Centre not only provides treatment for various ailments but also offers wellness therapies, including health-enhancing and rejuvenation treatments.	4	yes	no	no	4	yes	no	no
+tourism	679	ministral-14b	USR chunks	The Sahyadri Ayurveda Kendra manages welfare treatment, health improvement programs, and the treatment of various diseases.	5	no	no	no	3	no	yes	yes
+tourism	686	gemma3-4b	Hindi sentence	Teckadi is the most suitable place to take photographs of wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	gemma3-4b	USR chunks	Thekkady is the most appropriate place for taking pictures of wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	google_translate	Hindi sentence	Thekkady is the best place to take photographs of wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	gpt-oss-120b	Hindi sentence	Tekkdhi is the most suitable place to photograph wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	gpt-oss-120b	USR chunks	Thekkady is the most appropriate place for taking pictures of wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	indictrans2	Hindi sentence	Thekkady is the best place to photograph wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	ministral-14b	Hindi sentence	Thekkady is the most ideal location for capturing photographs of wild elephants.	5	no	no	no	5	no	no	no
+tourism	686	ministral-14b	USR chunks	Thekkady is the most appropriate place for taking pictures of wild elephants.	5	no	no	no	5	no	no	no
+tourism	708c	gemma3-4b	Hindi sentence	Hindu Murugan temple.	5	no	no	no	5	no	no	no
+tourism	708c	gemma3-4b	USR chunks	And the temple of Hindu Murugan is.	3	no	yes	no	4	yes	no	no
+tourism	708c	google_translate	Hindi sentence	There is a temple of Hindu Murugan.	5	no	no	no	5	no	no	no
+tourism	708c	gpt-oss-120b	Hindi sentence	There is a Hindu Murugan temple.	5	no	no	no	5	no	no	no
+tourism	708c	gpt-oss-120b	USR chunks	And there is a Hindu Murugan temple.	5	no	no	no	5	no	no	no
+tourism	708c	indictrans2	Hindi sentence	There is a temple of Hindu Murugan.	5	no	no	no	5	no	no	no
+tourism	708c	ministral-14b	Hindi sentence	The temple is dedicated to Hindu deities known as Murugan.	4	no	no	no	4	yes	no	no
+tourism	708c	ministral-14b	USR chunks	and the Hindu Murugan temple is	2	yes	yes	no	3	yes	no	no
+tourism	74	gemma3-4b	Hindi sentence	At Garh Mukteshwar Ganga temple, there is also a statue of Lord Brahma in addition to the Ganga Maiya statue.	5	no	no	no	5	no	no	no
+tourism	74	gemma3-4b	USR chunks	The statue of Brahma ji is installed besides Ganga Maiya in the Ganga Mandir of Gadha Mukteshwar.	3	no	no	yes	5	no	no	no
+tourism	74	google_translate	Hindi sentence	Apart from Mother Ganga, the idol of Lord Brahma is also installed in the Ganga temple of Garh Mukteshwar.	5	no	no	no	5	no	no	no
+tourism	74	gpt-oss-120b	Hindi sentence	In the Ganga Temple of Garh Mukteshwar, there is also a statue of Brahma Ji alongside the deity Ganga Maiya.	5	no	no	no	5	no	no	no
+tourism	74	gpt-oss-120b	USR chunks	Also a statue of Brahma beside Ganga Maiya is installed in the Ganga Temple of Gadha Mukteshwar.	4	no	no	yes	5	no	no	no
+tourism	74	indictrans2	Hindi sentence	The Ganga temple at Garh Mukteshwar also has an idol of Brahma, in addition to Ganga Maiya.	5	no	no	no	5	no	no	no
+tourism	74	ministral-14b	Hindi sentence	In the Ganga Temple of Garh Mukteshwar, apart from the revered idol of Ganga Maiya, there is also an installation of Lord Brahma.	5	no	no	no	4	yes	no	no
+tourism	74	ministral-14b	USR chunks	A statue of Brahma Ji is also installed beside the Ganga Maiya statue in the Ganga Mandir at Gadhimai.	2	no	no	yes	2	no	no	yes
+tourism	741	gemma3-4b	Hindi sentence	Madayippara, located in Pazhayangadi, Kannur, is rich in biodiversity and historical traditions.	5	no	no	no	5	no	no	no
+tourism	741	gemma3-4b	USR chunks	Madayippara, settled in Pazhayangadi of Kannur with bio-diversity and historical tradition, is rich.	5	no	no	no	3	no	no	yes
+tourism	741	google_translate	Hindi sentence	Madayippara, situated in Pazhayangadi of Kannur, is rich in bio-diversity and historical tradition.	5	no	no	no	5	no	no	no
+tourism	741	gpt-oss-120b	Hindi sentence	Madayippara, located in the western part of Kannur, is rich in biodiversity and historic tradition.	3	yes	yes	yes	3	yes	yes	yes
+tourism	741	gpt-oss-120b	USR chunks	Madayippara, settled in Pazhayangadi of Kannur, is rich with biodiversity and historical tradition.	5	no	no	no	5	no	no	no
+tourism	741	indictrans2	Hindi sentence	Madayippara in Pazhayangadi, Kannur is rich in biodiversity and historical heritage.	5	no	no	no	5	no	no	no
+tourism	741	ministral-14b	Hindi sentence	The quaint village of Madayippara, nestled in Kannur Paschimangad, is a treasure trove of biodiversity and steeped in rich historical traditions.	3	yes	no	yes	3	yes	no	yes
+tourism	741	ministral-14b	USR chunks	Madayippara, settled in Pazhayangadi of Kannur, is rich in biodiversity and historical tradition.	5	no	no	no	5	no	no	no
+tourism	750	gemma3-4b	Hindi sentence	Species, including carnivorous animals, plants, and 150 different species.	3	yes	no	yes	3	yes	no	yes
+tourism	750	gemma3-4b	USR chunks	There are carnivorous plants and 150 different species.	4	no	yes	no	3	yes	yes	no
+tourism	750	google_translate	Hindi sentence	Species, carnivorous, plants, 150 different species.	5	no	no	no	5	no	no	no
+tourism	750	gpt-oss-120b	Hindi sentence	Species, carnivorous, plants, of 150 different species.	4	no	no	no	4	no	no	no
+tourism	750	gpt-oss-120b	USR chunks	There are species, carnivorous plants and 150 different species.	5	no	no	no	4	yes	no	no
+tourism	750	indictrans2	Hindi sentence	Species, carnivores, flora, of 150 different species.	3	no	no	yes	3	no	no	yes
+tourism	750	ministral-14b	Hindi sentence	Species, carnivores, plants—**150 distinct species** in total.	2	no	no	yes	4	yes	no	no
+tourism	750	ministral-14b	USR chunks	There are 150 different species of carnivorous plants in this area.	4	yes	no	no	2	yes	yes	yes
+tourism	797	gemma3-4b	Hindi sentence	Arthur Miller introduced baseball to the Balochis.	1	yes	yes	yes	1	yes	yes	yes
+tourism	797	gemma3-4b	USR chunks	Arthur Millar introduced a cricket play to Thalassery.	2	no	no	yes	3	no	no	yes
+tourism	797	google_translate	Hindi sentence	It was Arthur Miller who introduced the game of cricket to Thalassery.	5	no	no	no	4	no	no	no
+tourism	797	gpt-oss-120b	Hindi sentence	It was Arthur Miller who introduced Talsherry to the game of cricket.	5	no	no	no	3	no	no	yes
+tourism	797	gpt-oss-120b	USR chunks	Arthur Millar only introduced cricket to Thalassery.	4	yes	no	no	2	no	no	yes
+tourism	797	indictrans2	Hindi sentence	It was Arthur Miller who introduced the game of cricket to Thalassery.	5	no	no	no	4	no	no	no
+tourism	797	ministral-14b	Hindi sentence	Arthur Miller was the one who introduced **Talaššeri** to the game of cricket.	2	no	no	yes	2	no	no	yes
+tourism	797	ministral-14b	USR chunks	Arthur Miller introduced cricket to Talasheri.	4	no	no	no	3	no	no	yes
+tourism	804	gemma3-4b	Hindi sentence	One of India most important aerial silk performers, the descendant of Tellashari.	2	yes	yes	yes	2	yes	yes	yes
+tourism	804	gemma3-4b	USR chunks	Udti Bijli, one of the important circus stars of India, is a child from Thalassery.	5	no	no	no	5	no	no	no
+tourism	804	google_translate	Hindi sentence	The progeny of Thalassery, a flying lightning among the important circus stars of India.	5	no	no	no	4	no	no	no
+tourism	804	gpt-oss-120b	Hindi sentence	A flying lightning Talshseri offspring, one of India prominent circus stars.	5	no	no	no	3	no	no	yes
+tourism	804	gpt-oss-120b	USR chunks	Udti Bijli, one of the important circus stars of India, is the child of Thalassery.	5	no	no	no	5	no	no	no
+tourism	804	indictrans2	Hindi sentence	One of the important circus stars of India, the Flying Lightning is the offspring of Thalassery.	5	no	no	no	5	no	no	no
+tourism	804	ministral-14b	Hindi sentence	One of India most iconic circus stars was the offspring of a flying lightning bolt—**Thalassery**, the legendary flying trapeze artist.	2	yes	yes	yes	2	yes	yes	yes
+tourism	804	ministral-14b	USR chunks	Udti Bijli, one of India most important circus stars, is the child of Thalassery.	4	no	no	yes	5	no	no	no
+tourism	808	gemma3-4b	Hindi sentence	The Mangalorean family revolutionized the baking industry by establishing bakeries across the length and breadth of Kerala.	3	no	no	yes	3	yes	yes	yes
+tourism	808	gemma3-4b	USR chunks	The Mampatti family has started a new revolution by establishing bakeries from one corner of Kerala to the other.	4	no	no	yes	4	no	no	yes
+tourism	808	google_translate	Hindi sentence	The Mampally family started a new revolution by establishing bakeries from one corner to the other in Kerala.	5	no	no	no	5	no	no	no
+tourism	808	gpt-oss-120b	Hindi sentence	The Mampally family set up bakeries across Kerala, sparking a new revolution.	5	no	no	no	5	no	no	no
+tourism	808	gpt-oss-120b	USR chunks	Mampally Parivar started one new revolution, having established bakeries from a corner of Kerala to the other corner.	5	no	no	no	5	no	no	no
+tourism	808	indictrans2	Hindi sentence	The Mampally family led a new revolution by setting up bakeries from one corner of Kerala to the other.	5	no	no	no	5	no	no	no
+tourism	808	ministral-14b	Hindi sentence	The Mampally family sparked a revolution by establishing bakeries from one corner of Kerala to the other.	5	no	no	no	5	no	no	no
+tourism	808	ministral-14b	USR chunks	The Mampally family sparked a new revolution by establishing bakeries from one corner of Kerala to the other.	5	no	no	no	5	no	no	no
+tourism	822b	gemma3-4b	Hindi sentence	Who depict rural life.	5	no	no	no	4	no	no	no
+tourism	822b	gemma3-4b	USR chunks	Which village life represents?	1	no	yes	yes	2	no	yes	yes
+tourism	822b	google_translate	Hindi sentence	Which presents rural life.	3	no	yes	yes	3	no	yes	yes
+tourism	822b	gpt-oss-120b	Hindi sentence	Those who advocate rural life.	5	no	no	no	2	no	no	yes
+tourism	822b	gpt-oss-120b	USR chunks	Which represents village life.	4	no	no	no	3	no	yes	yes
+tourism	822b	indictrans2	Hindi sentence	which represent village life.	5	no	no	no	5	no	no	no
+tourism	822b	ministral-14b	Hindi sentence	Those who advocate for rural life.	5	no	no	no	2	no	no	yes
+tourism	822b	ministral-14b	USR chunks	Which village represents village life.	1	yes	yes	yes	2	no	yes	yes
+tourism	828	gemma3-4b	Hindi sentence	Anyone belonging to any religion or caste can enter.	4	no	yes	no	3	no	yes	no
+tourism	828	gemma3-4b	USR chunks	A devotee following any caste and religion can enter Parassinikkadavu Shrimuttappan.	5	no	no	no	5	no	no	no
+tourism	828	google_translate	Hindi sentence	Devotees belonging to any caste and religion can enter Parassinikkadavu Muthappan.	4	no	no	yes	5	no	no	no
+tourism	828	gpt-oss-120b	Hindi sentence	In Parassinikkadavu Shrimuttappan, any devotee, regardless of caste or religion, may enter.	5	no	no	no	5	no	no	no
+tourism	828	gpt-oss-120b	USR chunks	A devotee, regardless of caste or religion, can also enter Parassinikkadavu Shrimuttappan.	5	no	no	no	4	yes	no	no
+tourism	828	indictrans2	Hindi sentence	Parassinikkadavu Muthappan can be entered by a devotee belonging to any caste and religion.	5	no	no	no	5	no	no	no
+tourism	828	ministral-14b	Hindi sentence	At the sacred shrine of **Sri Murugan**, devotees of any caste, creed, or faith are welcome to enter.	1	no	no	yes	2	yes	yes	yes
+tourism	828	ministral-14b	USR chunks	Devotees of any caste and religion can also enter the Parassinikkadavu Shrimuttappan temple.	5	no	no	no	4	yes	no	no
+tourism	830	gemma3-4b	Hindi sentence	The Muthappan Temple is 20 km away from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	gemma3-4b	USR chunks	The Muthappan Temple is 20 kilometres away from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	google_translate	Hindi sentence	Muthappan Temple is 20 km from Kannur. m. Is far away.	4	yes	no	no	3	yes	no	yes
+tourism	830	gpt-oss-120b	Hindi sentence	Muthappan Temple is 20 km away from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	gpt-oss-120b	USR chunks	Muthappan Mandir is 20 kilometres away from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	indictrans2	Hindi sentence	Muthappan Temple is 20 km from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	ministral-14b	Hindi sentence	The Muthappan Temple is located 20 kilometers away from Kannur.	5	no	no	no	5	no	no	no
+tourism	830	ministral-14b	USR chunks	The Muthappan Temple is 20 kilometres away from Kannur.	5	no	no	no	5	no	no	no
+tourism	858	gemma3-4b	Hindi sentence	Children's Park - This park is suitable for children under the age of 14 for jokes and fun.	5	no	no	no	3	no	no	yes
+tourism	858	gemma3-4b	USR chunks	This park is appropriate for the wit of aged children of 14 years.	1	yes	yes	yes	2	no	yes	yes
+tourism	858	google_translate	Hindi sentence	Children's Park - This park is suitable for the fun of children below 14 years of age.	5	no	no	no	5	no	no	no
+tourism	858	gpt-oss-120b	Hindi sentence	Children's park – this park is suitable for the recreation of children under 14 years old.	5	no	no	no	5	no	no	no
+tourism	858	gpt-oss-120b	USR chunks	This park is appropriate for the amusement of older children and for 14‑year‑old children.	1	yes	yes	yes	2	yes	yes	yes
+tourism	858	indictrans2	Hindi sentence	Children's Park - The park is suitable for recreation of children under 14 years of age.	5	no	no	no	5	no	no	no
+tourism	858	ministral-14b	Hindi sentence	Children's Park – This park is ideal for entertainment and recreation for children under 14 years of age.	5	no	no	no	4	yes	no	no
+tourism	858	ministral-14b	USR chunks	This park is suitable for children aged 14 and for keeping elderly children active.	1	yes	no	yes	1	yes	yes	yes
+tourism	865	gemma3-4b	Hindi sentence	One can enjoy the wonderful views of the Arabian Sea and the Chandragiri River from that fort.	5	no	no	no	5	no	no	no
+tourism	865	gemma3-4b	USR chunks	Excellent scenery of Arab Sagar and Chandragiri River can be seen from that fort.	3	no	no	yes	4	no	no	no
+tourism	865	google_translate	Hindi sentence	A wonderful view of the Arabian Sea and Chandragiri River can be enjoyed from that fort.	5	no	no	no	5	no	no	no
+tourism	865	gpt-oss-120b	Hindi sentence	From that fort, one can enjoy the marvelous view of the Arabian Sea and the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	865	gpt-oss-120b	USR chunks	The excellent scenery of Arab Sagar and the Chandragiri River can be tasted from that fort.	2	no	no	yes	3	no	no	yes
+tourism	865	indictrans2	Hindi sentence	One can enjoy the amazing view of the Arabian Sea and the Chandragiri River from that fort.	5	no	no	no	5	no	no	no
+tourism	865	ministral-14b	Hindi sentence	From the fort, one can enjoy breathtaking views of the Arabian Sea and the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	865	ministral-14b	USR chunks	From that fort, you can enjoy the excellent scenery of Arab Sagar Lake and the Chandragiri River.	2	yes	yes	yes	3	no	no	yes
+tourism	867	gemma3-4b	Hindi sentence	Bekal Resorts Development Corporation has provided boating facilities on the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	867	gemma3-4b	USR chunks	The Bekal Resorts Boat Launching Facility has been made available in the Chandra River.	2	no	yes	yes	2	yes	yes	yes
+tourism	867	google_translate	Hindi sentence	Bekal Resorts Development Corporation has provided boating facilities in Chandragiri river.	5	no	no	no	5	no	no	no
+tourism	867	gpt-oss-120b	Hindi sentence	Bekal Resorts Development Corporation has provided boating facilities on the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	867	gpt-oss-120b	USR chunks	Bekal Risorta Divalepamenta Kaurporeshan has made a boating facility available in the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	867	indictrans2	Hindi sentence	The Bekal Resorts Development Corporation has provided boating facilities in the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	867	ministral-14b	Hindi sentence	Bekal Resorts Development Corporation has introduced boating facilities on the Chandragiri River.	5	no	no	no	5	no	no	no
+tourism	867	ministral-14b	USR chunks	The Bekal Restoration Development Corporation has made boating facilities available on the Chandragiri River.	2	no	no	yes	4	no	no	yes
+tourism	871	gemma3-4b	Hindi sentence	A small island is covered in whitewashed greenery.	2	yes	yes	yes	2	yes	yes	yes
+tourism	871	gemma3-4b	USR chunks	Chittari is a small island covered by greenery.	5	no	no	no	5	no	no	no
+tourism	871	google_translate	Hindi sentence	Chittari is a small island covered with greenery.	5	no	no	no	5	no	no	no
+tourism	871	gpt-oss-120b	Hindi sentence	Chittari is a small island covered with greenery.	5	no	no	no	5	no	no	no
+tourism	871	gpt-oss-120b	USR chunks	Chittari is a small island covered by greenery.	5	no	no	no	5	no	no	no
+tourism	871	indictrans2	Hindi sentence	Chittari is a small island covered with greenery.	5	no	no	no	5	no	no	no
+tourism	871	ministral-14b	Hindi sentence	Chittagong is a small island enveloped in lush greenery.	3	no	no	yes	2	no	no	yes
+tourism	871	ministral-14b	USR chunks	Chittari is a small, green-covered island.	5	no	no	no	5	no	no	no
+tourism	882	gemma3-4b	Hindi sentence	The nearest airport to Kappil Beach is Mangalore, 50 km away.	5	no	no	no	5	no	no	no
+tourism	882	gemma3-4b	USR chunks	The nearest airport, Mangalore, is 50 kilometres away from Kappil Beach.	5	no	no	no	5	no	no	no
+tourism	882	google_translate	Hindi sentence	Nearest airport from Kappil Beach is Mangalore, 50 km. m. Is far away.	4	yes	no	no	3	no	no	yes
+tourism	882	gpt-oss-120b	Hindi sentence	The nearest airport to Kappil Beach, Mangalore, is 50 km away.	5	no	no	no	5	no	no	no
+tourism	882	gpt-oss-120b	USR chunks	The nearest airport, Mangalore, is 50 kilometres away from Kappil Bic.	4	no	no	no	3	no	no	yes
+tourism	882	indictrans2	Hindi sentence	The nearest airport from Kappil Beach is Mangalore, 50 km away.	5	no	no	no	5	no	no	no
+tourism	882	ministral-14b	Hindi sentence	The nearest airport to Kappil Beach is Mangalore International Airport, located approximately 50 kilometers away.	5	yes	no	no	4	yes	no	no
+tourism	882	ministral-14b	USR chunks	The nearest airport, Mangalore, is 50 kilometres away from Kappil Beach.	5	no	no	no	5	no	no	no
+tourism	88b	gemma3-4b	Hindi sentence	Approximately twenty million people visit the Garh Mukteshwar fair during the Ganga snan (bathing) every year.	1	no	yes	yes	2	no	no	yes
+tourism	88b	gemma3-4b	USR chunks	About 20 lakh people come during fairs of Gadha Mukteshwar for Ganga bath every year.	3	no	no	yes	4	no	no	no
+tourism	88b	google_translate	Hindi sentence	That every year about twenty lakh people come to take bath in the Ganga during the Garh Mukteshwar fair.	5	no	no	no	5	no	no	no
+tourism	88b	gpt-oss-120b	Hindi sentence	Approximately two million people come to take a dip in the Ganges at the Garh Mukteshwar fair each year.	5	no	no	no	5	no	no	no
+tourism	88b	gpt-oss-120b	USR chunks	About 20 lakh people come every year during the fairs of Gadha Mukteshwar for a Ganga bath.	4	no	no	yes	4	no	no	no
+tourism	88b	indictrans2	Hindi sentence	That every year about two million people come to take a bath in the Ganges during the Garh Mukteshwar Mela.	5	no	no	no	5	no	no	no
+tourism	88b	ministral-14b	Hindi sentence	Every year, nearly two million people visit the Ganga during the Kumbh Mela at Haridwar to take a holy dip.	2	yes	no	yes	2	yes	yes	yes
+tourism	88b	ministral-14b	USR chunks	About 20 lakh people come every year during the Gadhimai fairs at Gadha Mukteshwar to take a dip in the Ganges.	2	yes	no	yes	2	no	no	yes
+tourism	911	gemma3-4b	Hindi sentence	It has deep connections to the period of European colonial rule in India.	5	no	no	no	3	yes	yes	no
+tourism	911	gemma3-4b	USR chunks	The affinity of Anchuthengu with the European colonial government is in Bharat.	4	no	no	no	3	no	no	yes
+tourism	911	google_translate	Hindi sentence	Anchuthengu is related to the European colonial rule in India.	5	no	no	no	5	no	no	no
+tourism	911	gpt-oss-120b	Hindi sentence	In India, there is a connection between Anchu Tengu and European colonial rule.	5	no	no	no	5	no	no	no
+tourism	911	gpt-oss-120b	USR chunks	Anchuthengu affinity in India with the European colonial government exists.	5	no	no	no	3	no	no	yes
+tourism	911	indictrans2	Hindi sentence	Anchuthengu is associated with European colonial rule in India.	5	no	no	no	5	no	no	no
+tourism	911	ministral-14b	Hindi sentence	The history of **Anchuthengu** (or **Anchuthengu**) is linked to European colonial rule in India.	4	yes	no	no	4	yes	no	no
+tourism	911	ministral-14b	USR chunks	Anchuthengu in Bharat had an affinity with the European colonial government.	5	no	no	no	3	no	no	yes
+tourism	925	gemma3-4b	Hindi sentence	Both boating and the children's park are very popular with the children.	5	no	no	no	5	no	no	no
+tourism	925	gemma3-4b	USR chunks	Both boating and the children’s park also offer options to children.	2	yes	yes	yes	2	yes	yes	yes
+tourism	925	google_translate	Hindi sentence	Children also like boating and children's park very much.	5	no	no	no	5	no	no	no
+tourism	925	gpt-oss-120b	Hindi sentence	Both boating and the children's park are greatly liked by children.	5	no	no	no	5	no	no	no
+tourism	925	gpt-oss-120b	USR chunks	Both boating and the children's park are also a very good option for children.	3	yes	yes	yes	3	no	no	yes
+tourism	925	indictrans2	Hindi sentence	Both boating and children's park are very much liked by children.	5	no	no	no	5	no	no	no
+tourism	925	ministral-14b	Hindi sentence	Boating and the children’s park are both incredibly popular with kids.	5	no	no	no	4	no	no	no
+tourism	925	ministral-14b	USR chunks	Both boating and the children’s park are also very popular with children.	5	no	no	no	5	no	no	no
+tourism	933a	gemma3-4b	Hindi sentence	ISMA other features include a rice storage room and a roof garden of medicinal herbs.	5	no	no	no	5	no	no	no
+tourism	933a	gemma3-4b	USR chunks	Other specialities of Isma, i.s.m.a. like a container of paddy and the form gardana of medicinal herbs are also roof gardens of medicinal herbs.	1	yes	yes	yes	2	yes	yes	yes
+tourism	933a	google_translate	Hindi sentence	Other features of ISMA are the paddy granary and the roof garden of medicinal herbs.	5	no	no	no	5	no	no	no
+tourism	933a	gpt-oss-120b	Hindi sentence	ISMA also features a rice granary and a rooftop garden of medicinal herbs.	5	no	no	no	5	no	no	no
+tourism	933a	gpt-oss-120b	USR chunks	Other specialities of Isma, i.s.m.a., such as a paddy container and a gardana form of medicinal herb, are present, and the roof garden of medicinal herbs is present.	2	yes	no	yes	2	yes	no	yes
+tourism	933a	indictrans2	Hindi sentence	Other features of ISMA are the paddy shed and the roof garden of medicinal herbs.	5	no	no	no	5	no	no	no
+tourism	933a	ministral-14b	Hindi sentence	Isma (ISMA) also boasts unique features like a rice granary and a rooftop garden for medicinal herbs.	5	no	no	no	5	no	no	no
+tourism	933a	ministral-14b	USR chunks	ISMA other specialities, such as its paddy containers and *gardana* (medicinal herb forms), include a roof garden of medicinal herbs.	4	yes	no	no	2	yes	yes	yes
+tourism	94	gemma3-4b	Hindi sentence	The fair is held along the banks of the Ganges over an area of approximately 11 kilometers.	5	no	no	no	5	no	no	no
+tourism	94	gemma3-4b	USR chunks	A fair is held on the banks of the Ganga in an area of almost 11 kilometres.	5	no	no	no	5	no	no	no
+tourism	94	google_translate	Hindi sentence	The fair is held in an area of ​​about 11 kilometers on the banks of Ganga.	5	no	no	no	5	no	no	no
+tourism	94	gpt-oss-120b	Hindi sentence	The fair is held along the banks of the Ganges, covering an area of about 11 kilometers.	5	no	no	no	5	no	no	no
+tourism	94	gpt-oss-120b	USR chunks	A fair is held on the banks of the Ganga in an area of almost 11 kilometres.	5	no	no	no	5	no	no	no
+tourism	94	indictrans2	Hindi sentence	The fair takes place in an area of about 11 kilometers along the Ganges.	5	no	no	no	5	no	no	no
+tourism	94	ministral-14b	Hindi sentence	The fair is held along the banks of the Ganges, spanning an area of nearly 11 kilometers.	5	no	no	no	5	no	no	no
+tourism	94	ministral-14b	USR chunks	A fair is held on the banks of the Ganges over an area of almost 11 square kilometres.	4	yes	no	no	3	yes	no	yes
+tourism	96	gemma3-4b	Hindi sentence	Police forces have been significantly increased in गढ़ मुक्तेश्वर compared to previous times, from a security perspective.	5	no	no	no	4	yes	no	no
+tourism	96	gemma3-4b	USR chunks	More police force than before has been deployed from the Gadha Mukteshwar security point of view.	3	no	no	yes	3	no	no	yes
+tourism	96	google_translate	Hindi sentence	In terms of security, more police force has been deployed in Garh Mukteshwar than before.	5	no	no	no	5	no	no	no
+tourism	96	gpt-oss-120b	Hindi sentence	More police forces have been deployed in Garh Mukteshwar for safety than before.	5	no	no	no	5	no	no	no
+tourism	96	gpt-oss-120b	USR chunks	More police force has been deployed in Gadha Mukteshwar than before, from a security point of view.	3	no	no	yes	5	no	no	no
+tourism	96	indictrans2	Hindi sentence	In terms of security, more police force has been deployed in Garh Mukteshwar than before.	5	no	no	no	5	no	no	no
+tourism	96	ministral-14b	Hindi sentence	For security reasons, the police presence in Garh Mukteshwar has been significantly increased compared to before.	5	no	no	no	4	yes	no	no
+tourism	96	ministral-14b	USR chunks	More police have been deployed in Gadhimai from a security perspective than before.	3	no	no	yes	3	no	no	yes
+tourism	971	gemma3-4b	Hindi sentence	This excursion begins in Kappukad and passes through dense forests.	5	no	no	no	5	no	no	no
+tourism	971	gemma3-4b	USR chunks	This tour starting from Kappukad passes through a dense forest.	4	no	no	yes	5	no	no	no
+tourism	971	google_translate	Hindi sentence	Starting from Kappukad, this excursion passes through dense forests.	5	no	no	no	5	no	no	no
+tourism	971	gpt-oss-120b	Hindi sentence	This tour, beginning from Kappukad, passes through dense forest.	5	no	no	no	5	no	no	no
+tourism	971	gpt-oss-120b	USR chunks	This tour starting from Kappukad passes through a dense forest.	4	no	no	yes	5	no	no	no
+tourism	971	indictrans2	Hindi sentence	Starting from Kappukad, the tour passes through a dense forest.	5	no	no	no	5	no	no	no
+tourism	971	ministral-14b	Hindi sentence	This scenic journey, beginning from Kappukad, winds its way through dense forests.	5	yes	no	no	4	yes	no	no
+tourism	971	ministral-14b	USR chunks	This tour, starting from Kappukad in a dense forest, passes through.	2	no	yes	yes	2	no	yes	yes
+tourism	999	gemma3-4b	Hindi sentence	Here, copies of their works are kept safe.	3	no	yes	yes	3	no	yes	yes
+tourism	999	gemma3-4b	USR chunks	His creations have been conserved in this studio.	2	no	yes	yes	3	no	yes	no
+tourism	999	google_translate	Hindi sentence	Copies of his compositions have been preserved here in the studio.	5	no	no	no	5	no	no	no
+tourism	999	gpt-oss-120b	Hindi sentence	Copies of his works are kept safe in this very studio.	5	no	no	no	5	no	no	no
+tourism	999	gpt-oss-120b	USR chunks	Copies of his creations have been conserved in this studio.	5	no	no	no	5	no	no	no
+tourism	999	indictrans2	Hindi sentence	Copies of his works are preserved in the studio here.	5	no	no	no	5	no	no	no
+tourism	999	ministral-14b	Hindi sentence	The original copies of their works are securely preserved in this very studio.	3	yes	no	yes	4	yes	no	no
+tourism	999	ministral-14b	USR chunks	Copies of his creations have been preserved in this studio.	5	no	no	no	5	no	no	no
+tourism	Sent_16	gemma3-4b	Hindi sentence	It is a major line station on the main line from Mughalsarai, Uttar Pradesh, to Amritsar.	5	yes	no	no	3	yes	yes	yes
+tourism	Sent_16	gemma3-4b	USR chunks	The railway station on the main line from Mughal Sarai of Uttar Rail to Amritsar is.	3	no	no	yes	3	no	no	yes
+tourism	Sent_16	google_translate	Hindi sentence	The station is on the main line of Northern Railway from Mughal Sarai to Amritsar.	5	no	no	no	5	no	no	no
+tourism	Sent_16	gpt-oss-120b	Hindi sentence	It is a station on the North Railway main line from Mughal Sarai to Amritsar.	5	no	no	no	5	no	no	no
+tourism	Sent_16	gpt-oss-120b	USR chunks	The station is on the main line going from Mugal Sarai in Uttar Pradesh to Amritsar.	4	yes	no	no	3	yes	yes	no
+tourism	Sent_16	indictrans2	Hindi sentence	The station is on the main line of the Northern Railway from Mughal Sarai to Amritsar.	5	no	no	no	5	no	no	no
+tourism	Sent_16	ministral-14b	Hindi sentence	Mughalsarai is a major station on the North Central Railway main line connecting Mughalsarai to Amritsar.	1	yes	yes	yes	2	yes	yes	yes
+tourism	Sent_16	ministral-14b	USR chunks	The station is on the main line running from Mughal Sarai in Uttar Pradesh to Amritsar.	5	yes	no	no	4	yes	yes	no
+tourism	Sent_18	gemma3-4b	Hindi sentence	In ancient times, the revered sage Brahma performed a rigorous penance in Kanchi to pay his respects to Goddess Bhagavati.	4	no	no	yes	4	yes	yes	no
+tourism	Sent_18	gemma3-4b	USR chunks	Pitamah Brahma ji had performed a difficult penance in Kanchi for the visit of the mother goddess in ancient times.	5	no	no	no	4	no	no	no
+tourism	Sent_18	google_translate	Hindi sentence	In ancient times, Grandfather Brahma ji had performed arduous penance in Kanchi to have the darshan of Goddess Bhagavati.	5	no	no	no	5	no	no	no
+tourism	Sent_18	gpt-oss-120b	Hindi sentence	In ancient times, the great ancestor Brahma performed a severe penance in Kanchi to behold Mother Bhagavati.	5	no	no	no	5	no	no	no
+tourism	Sent_18	gpt-oss-120b	USR chunks	Pitamah Brahma ji performed a difficult penance for the visit of the mother goddess in Kanchi in ancient times.	5	no	no	no	4	no	no	no
+tourism	Sent_18	indictrans2	Hindi sentence	In ancient times, Pitamah Brahma Ji did hard penance for the darshan of Maa Bhagavati at Kanchi.	5	no	no	no	5	no	no	no
+tourism	Sent_18	ministral-14b	Hindi sentence	In ancient times, Lord Brahma, the primordial creator, underwent an arduous penance in Kanchi to seek the divine vision of Goddess Bhagavati.	5	yes	no	no	4	yes	no	no
+tourism	Sent_18	ministral-14b	USR chunks	Pitamah Brahma performed difficult penance in Kancipuram in ancient times to visit the mother goddess.	5	no	no	no	4	no	no	no
+tourism	Sent_23a	gemma3-4b	Hindi sentence	The station's name is Kanjeevaram.	4	no	yes	no	4	no	yes	no
+tourism	Sent_23a	gemma3-4b	USR chunks	Kanjeevaram is certainly the name of the station.	5	no	no	no	5	no	no	no
+tourism	Sent_23a	google_translate	Hindi sentence	The name of the station is definitely Kanjeevaram.	5	no	no	no	5	no	no	no
+tourism	Sent_23a	gpt-oss-120b	Hindi sentence	The station's name is definitely Kanjeevaram.	5	no	no	no	5	no	no	no
+tourism	Sent_23a	gpt-oss-120b	USR chunks	The name of the station is certainly Kanjeevaram.	5	no	no	no	5	no	no	no
+tourism	Sent_23a	indictrans2	Hindi sentence	The name of the station is definitely Kanjeevaram,	5	no	no	no	5	no	no	no
+tourism	Sent_23a	ministral-14b	Hindi sentence	The name of the station is definitely **Kancheepuram**.	5	no	no	no	2	no	no	yes
+tourism	Sent_23a	ministral-14b	USR chunks	The name of the station is certainly Kanchipuram.	2	no	no	yes	4	no	no	no
+tourism	Sent_29	gemma3-4b	Hindi sentence	The Madhya Railway Mumbai-Bhopal-Delhi line has one branch that goes to Ujjain from Bhopal station.	5	no	no	no	4	no	no	no
+tourism	Sent_29	gemma3-4b	USR chunks	One line from the Bhopal Station of Mumbai-Bhopal-Delhi Line of Madhya Pradesh Railway goes to Ujjain.	3	no	no	yes	3	no	no	yes
+tourism	Sent_29	google_translate	Hindi sentence	A line from Bhopal station of Mumbai-Bhopal-Delhi line of Central Railway goes to Ujjain.	5	no	no	no	5	no	no	no
+tourism	Sent_29	gpt-oss-120b	Hindi sentence	A line from Bhopal station on the Central Railway Mumbai–Bhopal–Delhi route goes to Ujjain.	5	no	no	no	5	no	no	no
+tourism	Sent_29	gpt-oss-120b	USR chunks	One line runs from Bhopal station on the Mumbai‑Bhopal‑Delhi line of the Madhya Railway to Ujjain.	5	no	no	no	4	no	no	yes
+tourism	Sent_29	indictrans2	Hindi sentence	One line from Bhopal station of Central Railway Mumbai-Bhopal-Delhi line goes to Ujjain.	5	no	no	no	5	no	no	no
+tourism	Sent_29	ministral-14b	Hindi sentence	The Central Railway Mumbai-Bhopal-Delhi route has a branch line extending from Bhopal Station to Ujjain.	5	no	no	no	5	no	no	no
+tourism	Sent_29	ministral-14b	USR chunks	One railway line from the Bhopal station on the Mumbai-Bhopal-Delhi route in Madhya Pradesh goes to Ujjain.	5	yes	no	no	3	yes	yes	no
+tourism	Sent_38	gemma3-4b	Hindi sentence	Let go to the Ganga Mela at Garh Mukteshwar.	5	no	no	no	4	no	no	no
+tourism	Sent_38	gemma3-4b	USR chunks	Go to the Gadha Mukteshwar Ganga Mela.	2	no	no	yes	4	no	no	no
+tourism	Sent_38	google_translate	Hindi sentence	Let go to Ganga Fair of Garh Mukteshwar.	4	no	no	no	4	no	no	no
+tourism	Sent_38	gpt-oss-120b	Hindi sentence	Let go to the Ganga Fair at Garh Mukteshwar.	4	no	no	no	4	no	no	no
+tourism	Sent_38	gpt-oss-120b	USR chunks	Go to the Ganga Mela of Gadha Mukteshwar.	3	no	no	yes	4	no	no	no
+tourism	Sent_38	indictrans2	Hindi sentence	Let go to the Ganga Mela of Garh Mukteshwar.	4	no	no	no	4	no	no	no
+tourism	Sent_38	ministral-14b	Hindi sentence	Let head to the Ganga Mela at Garh Mukteshwar!	5	no	no	no	5	no	no	no
+tourism	Sent_38	ministral-14b	USR chunks	Go to the Ganga Mela at Gadhimai.	2	yes	yes	yes	2	no	no	yes
+tourism	Sent_4	gemma3-4b	Hindi sentence	These seven holy sites are described in scriptures as the seven cities or Saptapuris.	5	no	no	no	5	no	no	no
+tourism	Sent_4	gemma3-4b	USR chunks	These seven religious places are described as seven places or Saptapuris in scriptures.	4	no	no	yes	4	no	no	no
+tourism	Sent_4	google_translate	Hindi sentence	These seven religious places are described in the scriptures as seven cities or Saptapuris.	5	no	no	no	5	no	no	no
+tourism	Sent_4	gpt-oss-120b	Hindi sentence	These seven sacred sites are described in the scriptures as the seven cities or Sapta‑puri.	5	no	no	no	5	no	no	no
+tourism	Sent_4	gpt-oss-120b	USR chunks	These seven religious places are described in scriptures as the seven places, or Saptapuris.	4	no	yes	yes	4	no	no	no
+tourism	Sent_4	indictrans2	Hindi sentence	These seven shrines are described in the texts as the seven cities or Saptapuris.	5	no	no	no	5	no	no	no
+tourism	Sent_4	ministral-14b	Hindi sentence	These seven sacred sites are described in scriptures as seven cities—or the **Sapta Puri** (seven holy abodes).	5	no	no	no	4	yes	no	no
+tourism	Sent_4	ministral-14b	USR chunks	These seven religious places are described in the scriptures as the seven sacred sites, or Saptapuris.	4	no	no	yes	4	yes	no	no
+tourism	Sent_8a	gemma3-4b	Hindi sentence	Varanasi is located 7 miles from Mughalsarai station on the main railway line connecting Amritsar and Dehradun, passing through Mughalsarai.	5	no	no	no	3	yes	no	yes
+tourism	Sent_8a	gemma3-4b	USR chunks	Kashi is 7 miles from Mugal Saray Station, which is located on the main railway line going from Mugal Saray Amritsar and Dehradun.	4	no	no	no	3	no	no	yes
+tourism	Sent_8a	google_translate	Hindi sentence	Kashi is 7 miles from Mughal Sarai station on the main railway line from Mughal Sarai to Amritsar and Dehradun.	5	no	no	no	5	no	no	no
+tourism	Sent_8a	gpt-oss-120b	Hindi sentence	Kashi is located 7 miles from Mughal Sarai station on the main railway line that runs from Mughal Sarai to Amritsar and Dehradun.	5	no	no	no	5	no	no	no
+tourism	Sent_8a	gpt-oss-120b	USR chunks	Kashi is on the main railway line that runs from Mugal Saray Amritsar and Dehradun, 7 miles from Mugal Saray Station.	5	no	no	no	3	no	no	yes
+tourism	Sent_8a	indictrans2	Hindi sentence	Kashi is 7 miles from Mughal Sarai station on the main railway line from Mughal Sarai to Amritsar and Dehradun.	5	no	no	no	5	no	no	no
+tourism	Sent_8a	ministral-14b	Hindi sentence	The city of **Varanasi (Kashi)** lies **7 miles (approximately 11 kilometers)** from **Mughalsarai Junction**, situated on the main railway line connecting Mughalsarai to **Amritsar** and **Dehradun**.	5	yes	no	no	4	yes	no	no
+tourism	Sent_8a	ministral-14b	USR chunks	Kashi is on the main railway line running from Mughal Sarai to Amritsar and Dehradun, just 7 miles from Mughal Sarai Station.	5	no	no	no	5	no	no	no
+tourism	Sent_8b	gemma3-4b	Hindi sentence	And from here, 4 miles further on, is Varanasi Cantonment Station.	5	no	no	no	4	yes	no	no
+tourism	Sent_8b	gemma3-4b	USR chunks	Banaras Chavani Station is 4 miles ahead of it.	5	no	no	no	5	no	no	no
+tourism	Sent_8b	google_translate	Hindi sentence	And 4 miles ahead is Banaras Cantonment Station.	5	no	no	no	5	no	no	no
+tourism	Sent_8b	gpt-oss-120b	Hindi sentence	And 4 miles ahead of that is Banaras Cantonment station.	5	no	no	no	5	no	no	no
+tourism	Sent_8b	gpt-oss-120b	USR chunks	And the Banaras Chavani station is 4 miles ahead.	4	no	yes	no	3	no	yes	no
+tourism	Sent_8b	indictrans2	Hindi sentence	And 4 miles ahead of it is Banaras Cantonment Station.	5	no	no	no	5	no	no	no
+tourism	Sent_8b	ministral-14b	Hindi sentence	And just 4 miles further from there is the Varanasi Cantonment railway station.	5	no	no	no	4	yes	no	no
+tourism	Sent_8b	ministral-14b	USR chunks	The Banaras Railway Station is four miles ahead of it.	3	no	no	yes	3	no	yes	yes
